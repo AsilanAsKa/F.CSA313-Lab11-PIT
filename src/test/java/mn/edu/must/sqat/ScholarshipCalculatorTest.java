@@ -86,4 +86,21 @@ void scholarship_returnsCorrectPercentForEachRule() {
         assertThrows(IllegalArgumentException.class, () -> calc.scholarship(4.1, 10, false));
         assertThrows(IllegalArgumentException.class, () -> calc.scholarship(3.0, -1, false));
     }
+    @Test
+void scholarship_checksExactBoundaries() {
+    // 100%-ийн тэтгэлгийн босго
+    assertEquals(100, calc.scholarship(3.8, 15, false));
+    assertEquals(70, calc.scholarship(3.8, 14, false));
+    assertEquals(70, calc.scholarship(3.79, 15, false));
+
+    // 70%-ийн тэтгэлгийн босго
+    assertEquals(70, calc.scholarship(3.4, 12, false));
+    assertEquals(50, calc.scholarship(3.4, 11, false));
+    assertEquals(50, calc.scholarship(3.39, 12, false));
+
+    // 50%-ийн тэтгэлгийн босго
+    assertEquals(50, calc.scholarship(3.0, 0, false));
+    assertEquals(0, calc.scholarship(2.99, 20, false));
+     assertEquals(0, calc.scholarship(0.0, 0, false));
+}
 }
