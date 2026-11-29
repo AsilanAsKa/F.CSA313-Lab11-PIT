@@ -1,0 +1,10 @@
+584:1. gpa : Replaced double addition with subtraction &rarr; SURVIVED<br/>
+616:1. gpa : Replaced double addition with subtraction &rarr; SURVIVED<br/>
+674:1. gpa : replaced double return with 0.0d for mn/edu/must/sqat/ScholarshipCalculator::gpa &rarr; SURVIVED<br/>
+733:1. scholarship : changed conditional boundary &rarr; SURVIVED<br/>
+734:2. scholarship : changed conditional boundary &rarr; SURVIVED<br/>
+1000:<p class='SURVIVED'><span class='pop'>1.<span><b>1</b><br/><b>Location : </b>gpa<br/><b>Killed by : </b>none</span></span> Replaced double addition with subtraction &rarr; SURVIVED</span>
+1027:<p class='SURVIVED'><span class='pop'>1.<span><b>1</b><br/><b>Location : </b>gpa<br/><b>Killed by : </b>none</span></span> Replaced double addition with subtraction &rarr; SURVIVED</span>
+1044:</div> <p class='SURVIVED'><span class='pop'>2.<span><b>2</b><br/><b>Location : </b>gpa<br/><b>Killed by : </b>none</span></span> replaced double return with 0.0d for mn/edu/must/sqat/ScholarshipCalculator::gpa &rarr; SURVIVED</span>
+1061:</div> <p class='SURVIVED'><span class='pop'>2.<span><b>2</b><br/><b>Location : </b>scholarship<br/><b>Killed by : </b>none</span></span> changed conditional boundary &rarr; SURVIVED</span>
+1070:</div> <p class='SURVIVED'><span class='pop'>6.<span><b>6</b><br/><b>Location : </b>scholarship<br/><b>Killed by : </b>none</span></span> changed conditional boundary &rarr; SURVIVED</span>
