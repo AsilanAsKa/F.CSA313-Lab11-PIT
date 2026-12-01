@@ -4,7 +4,7 @@
 [[1;34mINFO[m] [1mBuilding lab11-pit 1.0[m
 [[1;34mINFO[m] [1m--------------------------------[ jar ]---------------------------------[m
 [[1;34mINFO[m] 
-[[1;34mINFO[m] [1m--- [0;32mpitest-maven:1.18.1:mutationCoverage[m [1m(default-cli)[m @ [36mlab11-pit[0;1m ---[m
+[[1;34mINFO[m] [1m--- [0;32mpitest-maven:1.16.1:mutationCoverage[m [1m(default-cli)[m @ [36mlab11-pit[0;1m ---[m
 [[1;34mINFO[m] Root dir is : /home/asilan/lab11-pit-test
 [[1;34mINFO[m] Found plugin : Default csv report plugin
 [[1;34mINFO[m] Found plugin : Default xml report plugin
@@ -47,442 +47,18 @@
 [[1;34mINFO[m] Found shared classpath plugin : Default mutation engine
 [[1;34mINFO[m] Found shared classpath plugin : JUnit 5 test framework support
 [[1;34mINFO[m] Found shared classpath plugin : JUnit plugin
-[[1;34mINFO[m] Found shared classpath plugin : Support for mocking frameworks using javassist
-[[1;34mINFO[m] Found shared classpath plugin : Reset environment for javassist
 [[1;34mINFO[m] Available mutators : EXPERIMENTAL_ARGUMENT_PROPAGATION,FALSE_RETURNS,TRUE_RETURNS,CONDITIONALS_BOUNDARY,CONSTRUCTOR_CALLS,EMPTY_RETURNS,INCREMENTS,INLINE_CONSTS,INVERT_NEGS,MATH,NEGATE_CONDITIONALS,NON_VOID_METHOD_CALLS,NULL_RETURNS,PRIMITIVE_RETURNS,REMOVE_CONDITIONALS_EQUAL_IF,REMOVE_CONDITIONALS_EQUAL_ELSE,REMOVE_CONDITIONALS_ORDER_IF,REMOVE_CONDITIONALS_ORDER_ELSE,VOID_METHOD_CALLS,EXPERIMENTAL_BIG_DECIMAL,EXPERIMENTAL_BIG_INTEGER,EXPERIMENTAL_MEMBER_VARIABLE,EXPERIMENTAL_NAKED_RECEIVER,REMOVE_INCREMENTS,EXPERIMENTAL_SWITCH
 [[1;34mINFO[m] Adding org.pitest:pitest-junit5-plugin to SUT classpath
 [[1;34mINFO[m] Adding org.pitest:pitest to SUT classpath
 [[1;34mINFO[m] Auto adding org.junit.platform:junit-platform-launcher:jar:1.10.2 < central (https://repo.maven.apache.org/maven2, default, releases) to classpath.
 [[1;34mINFO[m] Mutating from /home/asilan/lab11-pit-test/target/classes
-[[1;34mINFO[m] Defaulting target tests to match packages in test build directory
-12:11:51 AM PIT >> INFO : Project base directory is /home/asilan/lab11-pit-test
-12:11:51 AM PIT >> INFO : ---------------------------------------------------------------------------
-12:11:51 AM PIT >> INFO : Enabled (+) and disabled (-) features.
-12:11:51 AM PIT >> INFO : -----------------------------------------
-12:11:51 AM PIT >> INFO : +auto_assertionsAutomatically add -ea to launch args to enable assertions
-12:11:51 AM PIT >> INFO : +defaultcoverageDefault coverage exporter
-12:11:51 AM PIT >> INFO : +fann           Filters mutations in classes and methods with matching annotations of class or runtime retention
-12:11:51 AM PIT >> INFO :   [annotation]    Annotation to avoid (full package name not required)
-12:11:51 AM PIT >> INFO : +fassert        Filters mutations in compiler generated code for assertions
-12:11:51 AM PIT >> INFO : +fenum          Filters junk mutations in enums
-12:11:51 AM PIT >> INFO : +feswitch       Filters mutations in switch statements on enums
-12:11:51 AM PIT >> INFO : +ffblock        Filters mutations in code duplicated by finally block inlining
-12:11:51 AM PIT >> INFO : +ffeach         Filters mutations in compiler generated code that implements for each loops
-12:11:51 AM PIT >> INFO : +ffloop         Filters any mutations to increments in for loops as they may cause timeouts
-12:11:51 AM PIT >> INFO : +fgroovy        Filters out junk mutations in groovy code
-12:11:51 AM PIT >> INFO : +finfinc        Filters mutations to increments that may cause infinite loops
-12:11:51 AM PIT >> INFO : +finfit         Filters mutations that may cause infinite loops by removing calls to iterator.next
-12:11:51 AM PIT >> INFO : +finull         Filters mutations in compiler generated code that checks for null by calling getClass
-12:11:51 AM PIT >> INFO : +fkotlin        Filters out junk mutations in bytecode created by compiler for kotlin language features
-12:11:51 AM PIT >> INFO : +flogcall       Filters mutations in code that makes calls to logging frameworks
-12:11:51 AM PIT >> INFO : +fmrnull        Filters mutations in compiler generated code that inserts Objects.requireNonNull for method references
-12:11:51 AM PIT >> INFO : +frecord        Filters mutations in compiler generated record code
-12:11:51 AM PIT >> INFO : +fretequiv      Filters return vals mutants with bytecode equivalent to the unmutated class
-12:11:51 AM PIT >> INFO : +fsequivdiv     Filters equivalent mutations of the form x * -1 -> x / -1
-12:11:51 AM PIT >> INFO : +fsequivequals  Filters equivalent mutations that affect only performance in short cutting equals methods
-12:11:51 AM PIT >> INFO : +fstati         Filters mutations in static initializers and code called only from them
-12:11:51 AM PIT >> INFO : +fstrswitch     Filters mutations in compiler generated code for string switch statements
-12:11:51 AM PIT >> INFO : +ftrywr         Filters mutations in code generated for try with resources statements
-12:11:51 AM PIT >> INFO : +lombok         Filters out junk mutations generated by lombok
-12:11:51 AM PIT >> INFO : +macos_focus    Auto add java.awt.headless=true to keep keyboard focus on Mac OS
-12:11:51 AM PIT >> INFO : -auto_threads   Auto set number of threads based on machine
-12:11:51 AM PIT >> INFO : -classlimit     Limits the maximum number of mutations per class
-12:11:51 AM PIT >> INFO :   [limit]         Integer value for maximum mutations to create per class
-12:11:51 AM PIT >> INFO : -export         Exports mutants bytecode and other details to disk
-12:11:51 AM PIT >> INFO : -funmodifiablecollectionFilter mutations to defensive wrappers such as unmodifiableCollection on return or field write
-12:11:51 AM PIT >> INFO : -nofirstline    Filters mutants with line number <= 1
-12:11:51 AM PIT >> INFO : ---------------------------------------------------------------------------
-12:11:51 AM PIT >> FINE : Running report with ReportOptions[mode=NORMAL, targetClasses=[mn.edu.must.sqat.ScholarshipCalculator], excludedMethods=[], excludedClasses=[], excludedTestClasses=[], codePaths=[/home/asilan/lab11-pit-test/target/classes], reportDir='/home/asilan/lab11-pit-test/target/pit-reports', historyInputLocation=null, historyOutputLocation=null, sourceDirs=[/home/asilan/lab11-pit-test/src/main/java, /home/asilan/lab11-pit-test/src/test/java], classPathElements=[/home/asilan/lab11-pit-test/target/test-classes, /home/asilan/lab11-pit-test/target/classes, /home/asilan/.m2/repository/org/junit/jupiter/junit-jupiter/5.10.2/junit-jupiter-5.10.2.jar, /home/asilan/.m2/repository/org/junit/jupiter/junit-jupiter-api/5.10.2/junit-jupiter-api-5.10.2.jar, /home/asilan/.m2/repository/org/opentest4j/opentest4j/1.3.0/opentest4j-1.3.0.jar, /home/asilan/.m2/repository/org/junit/platform/junit-platform-commons/1.10.2/junit-platform-commons-1.10.2.jar, /home/asilan/.m2/repository/org/apiguardian/apiguardian-api/1.1.2/apiguardian-api-1.1.2.jar, /home/asilan/.m2/repository/org/junit/jupiter/junit-jupiter-params/5.10.2/junit-jupiter-params-5.10.2.jar, /home/asilan/.m2/repository/org/junit/jupiter/junit-jupiter-engine/5.10.2/junit-jupiter-engine-5.10.2.jar, /home/asilan/.m2/repository/org/junit/platform/junit-platform-engine/1.10.2/junit-platform-engine-1.10.2.jar, /home/asilan/.m2/repository/org/pitest/pitest-junit5-plugin/1.2.2/pitest-junit5-plugin-1.2.2.jar, /home/asilan/.m2/repository/org/pitest/pitest/1.18.1/pitest-1.18.1.jar, /home/asilan/.m2/repository/org/junit/platform/junit-platform-launcher/1.10.2/junit-platform-launcher-1.10.2.jar], mutators=[DEFAULTS], features=[], jvmArgs=[-ea, -Djava.awt.headless=true], argLine=null, numberOfThreads=1, timeoutFactor=1.25, timeoutConstant=3000, targetTests=[^mn\.edu\.must\.sqat\..*$], loggingClasses=[], verbosity=VERBOSE, failWhenNoMutations=true, skipFailingTests=false, outputs=[HTML], groupConfig=TestGroupConfig [excludedGroups=[], includedGroups=[]], fullMutationMatrix=false, mutationUnitSize=0, shouldCreateTimestampedReports=false, detectInlinedCode=true, exportLineCoverage=false, mutationThreshold=0, coverageThreshold=0, testStrengthThreshold=0, mutationEngine='gregor', javaExecutable='null', includeLaunchClasspath=true, properties={}, maxSurvivors=0, excludedRunners=[], includedTestMethods=[], testPlugin='', projectBase=/home/asilan/lab11-pit-test, inputEncoding=UTF-8, outputEncoding=UTF-8, reportCoverage=true, arcmutateMissing=true]
-12:11:51 AM PIT >> FINE : System class path is /usr/share/maven/boot/plexus-classworlds-2.x.jar
-12:11:51 AM PIT >> FINE : Maximum available memory is 3934 mb
-12:11:52 AM PIT >> INFO : Created 1 mutation test units in pre scan
-12:11:52 AM PIT >> FINE : MINION : Installing PIT agent
-12:11:52 AM PIT >> INFO : Sending 2 test classes to minion
-12:11:52 AM PIT >> INFO : Sent tests to minion
-12:11:52 AM PIT >> INFO : MINION : 12:11:52 AM PIT >> FINE : Expecting 2 tests classes from parent
-12:11:52 AM PIT >> INFO : MINION : 12:11:52 AM PIT >> FINE : Tests classes received
-12:11:52 AM PIT >> INFO : MINION : 12:11:52 AM PIT >> INFO : Checking environment
-12:11:53 AM PIT >> INFO : MINION : 12:11:53 AM PIT >> FINE : Gathering coverage for test Description [testClass=mn.edu.must.sqat.ScholarshipCalculatorTest, name=[engine:junit-jupiter]/[class:mn.edu.must.sqat.ScholarshipCalculatorTest]/[method:gpa_invalidInputs_throw()]]
-12:11:53 AM PIT >> INFO : MINION : 12:11:53 AM PIT >> FINE : Gathering coverage for test Description [testClass=mn.edu.must.sqat.ScholarshipCalculatorTest, name=[engine:junit-jupiter]/[class:mn.edu.must.sqat.ScholarshipCalculatorTest]/[method:scholarship_invalidInputs_throw()]]
-12:11:53 AM PIT >> INFO : MINION : 12:11:53 AM PIT >> FINE : Gathering coverage for test Description [testClass=mn.edu.must.sqat.ScholarshipCalculatorTest, name=[engine:junit-jupiter]/[class:mn.edu.must.sqat.ScholarshipCalculatorTest]/[method:scholarship_isAlwaysValidPercent()]]
-12:11:53 AM PIT >> INFO : MINION : 12:11:53 AM PIT >> FINE : Gathering coverage for test Description [testClass=mn.edu.must.sqat.ScholarshipCalculatorTest, name=[engine:junit-jupiter]/[class:mn.edu.must.sqat.ScholarshipCalculatorTest]/[method:letterGrade_returnsSomethingForAllRanges()]]
-12:11:53 AM PIT >> INFO : MINION : 12:11:53 AM PIT >> FINE : Gathering coverage for test Description [testClass=mn.edu.must.sqat.ScholarshipCalculatorTest, name=[engine:junit-jupiter]/[class:mn.edu.must.sqat.ScholarshipCalculatorTest]/[method:letterGrade_invalidInputs_throw()]]
-12:11:53 AM PIT >> INFO : MINION : 12:11:53 AM PIT >> FINE : Gathering coverage for test Description [testClass=mn.edu.must.sqat.ScholarshipCalculatorTest, name=[engine:junit-jupiter]/[class:mn.edu.must.sqat.ScholarshipCalculatorTest]/[method:gpa_isAlwaysInRange()]]
-12:11:53 AM PIT >> INFO : MINION : 12:11:53 AM PIT >> INFO : Found 6 tests
-12:11:53 AM PIT >> INFO : MINION : 12:11:53 AM PIT >> INFO : 6 tests discovered
-12:11:53 AM PIT >> INFO : MINION : 12:11:53 AM PIT >> INFO : All 6 tests were executed as part of discovery.
-/-\|/-12:11:53 AM PIT >> FINE : Coverage generator Minion exited ok
-12:11:53 AM PIT >> INFO : Calculated coverage in 1 seconds.
-12:11:53 AM PIT >> FINE : Used memory after coverage calculation 122 mb
-12:11:53 AM PIT >> FINE : Free Memory after coverage calculation 125 mb
-12:11:53 AM PIT >> INFO : Created 1 mutation test units
-12:11:53 AM PIT >> FINE : Used memory before analysis start 125 mb
-12:11:53 AM PIT >> FINE : Free Memory before analysis start 122 mb
-12:11:53 AM PIT >> FINE : Running 1 units
-stdout  : Installing PIT agent
-stderr  : 12:11:54 AM PIT >> FINE : Running mutation MutationDetails [id=MutationIdentifier [location=Location [clazz=mn.edu.must.sqat.ScholarshipCalculator, method=letterGrade, methodDesc=(D)Ljava/lang/String;], indexes=[44], mutator=org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_ORDER_ELSE], filename=ScholarshipCalculator.java, block=[8], lineNumber=25, description=removed conditional - replaced comparison check with false, testsInOrder=[mn.edu.must.sqat.ScholarshipCalculatorTest.[engine:junit-jupiter]/[class:mn.edu.must.sqat.ScholarshipCalculatorTest]/[method:gpa_isAlwaysInRange()], mn.edu.must.sqat.ScholarshipCalculatorTest.[engine:junit-jupiter]/[class:mn.edu.must.sqat.ScholarshipCalculatorTest]/[method:letterGrade_returnsSomethingForAllRanges()]]]
-stderr  : 12:11:54 AM PIT >> FINE : mutating method letterGrade
-stderr  : 12:11:54 AM PIT >> FINE : 2 relevant test for letterGrade
-stderr  : 12:11:54 AM PIT >> FINE : replaced class with mutant in 12 ms
-stderr  : 12:11:54 AM PIT >> FINE : Running 1 units
-stderr  : 12:11:55 AM PIT >> FINE : Mutation MutationIdentifier [location=Location [clazz=mn.edu.must.sqat.ScholarshipCalculator, method=letterGrade, methodDesc=(D)Ljava/lang/String;], indexes=[44], mutator=org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_ORDER_ELSE] detected = SURVIVED
-stderr  : 12:11:55 AM PIT >> FINE : processed mutation in 153 ms.
-stderr  : 12:11:55 AM PIT >> FINE : Running mutation MutationDetails [id=MutationIdentifier [location=Location [clazz=mn.edu.must.sqat.ScholarshipCalculator, method=scholarship, methodDesc=(DIZ)I], indexes=[6], mutator=org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_ORDER_ELSE], filename=ScholarshipCalculator.java, block=[0], lineNumber=48, description=removed conditional - replaced comparison check with false, testsInOrder=[mn.edu.must.sqat.ScholarshipCalculatorTest.[engine:junit-jupiter]/[class:mn.edu.must.sqat.ScholarshipCalculatorTest]/[method:scholarship_isAlwaysValidPercent()], mn.edu.must.sqat.ScholarshipCalculatorTest.[engine:junit-jupiter]/[class:mn.edu.must.sqat.ScholarshipCalculatorTest]/[method:scholarship_invalidInputs_throw()]]]
-12:11:55 AM PIT >> FINE : MutationIdentifier [location=Location [clazz=mn.edu.must.sqat.ScholarshipCalculator, method=letterGrade, methodDesc=(D)Ljava/lang/String;], indexes=[44], mutator=org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_ORDER_ELSE] SURVIVED
-stderr  : 12:11:55 AM PIT >> FINE : mutating method scholarship
-stderr  : 12:11:55 AM PIT >> FINE : 2 relevant test for scholarship
-stderr  : 12:11:55 AM PIT >> FINE : replaced class with mutant in 26 ms
-stderr  : 12:11:55 AM PIT >> FINE : Running 1 units
-stderr  : 12:11:55 AM PIT >> FINE : Mutation MutationIdentifier [location=Location [clazz=mn.edu.must.sqat.ScholarshipCalculator, method=scholarship, methodDesc=(DIZ)I], indexes=[6], mutator=org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_ORDER_ELSE] detected = KILLED by [mn.edu.must.sqat.ScholarshipCalculatorTest.[engine:junit-jupiter]/[class:mn.edu.must.sqat.ScholarshipCalculatorTest]/[method:scholarship_isAlwaysValidPercent()]]
-stderr  : 12:11:55 AM PIT >> FINE : processed mutation in 59 ms.
-stderr  : 12:11:55 AM PIT >> FINE : Running mutation MutationDetails [id=MutationIdentifier [location=Location [clazz=mn.edu.must.sqat.ScholarshipCalculator, method=scholarship, methodDesc=(DIZ)I], indexes=[58], mutator=org.pitest.mutationtest.engine.gregor.mutators.ConditionalsBoundaryMutator], filename=ScholarshipCalculator.java, block=[13], lineNumber=54, description=changed conditional boundary, testsInOrder=[mn.edu.must.sqat.ScholarshipCalculatorTest.[engine:junit-jupiter]/[class:mn.edu.must.sqat.ScholarshipCalculatorTest]/[method:scholarship_isAlwaysValidPercent()]]]
-12:11:55 AM PIT >> FINE : MutationIdentifier [location=Location [clazz=mn.edu.must.sqat.ScholarshipCalculator, method=scholarship, methodDesc=(DIZ)I], indexes=[6], mutator=org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_ORDER_ELSE] KILLED by [mn.edu.must.sqat.ScholarshipCalculatorTest.[engine:junit-jupiter]/[class:mn.edu.must.sqat.ScholarshipCalculatorTest]/[method:scholarship_isAlwaysValidPercent()]]
-stderr  : 12:11:55 AM PIT >> FINE : mutating method scholarship
-stderr  : 12:11:55 AM PIT >> FINE : 1 relevant test for scholarship
-stderr  : 12:11:55 AM PIT >> FINE : replaced class with mutant in 28 ms
-stderr  : 12:11:55 AM PIT >> FINE : Running 1 units
-stderr  : 12:11:55 AM PIT >> FINE : Mutation MutationIdentifier [location=Location [clazz=mn.edu.must.sqat.ScholarshipCalculator, method=scholarship, methodDesc=(DIZ)I], indexes=[58], mutator=org.pitest.mutationtest.engine.gregor.mutators.ConditionalsBoundaryMutator] detected = SURVIVED
-stderr  : 12:11:55 AM PIT >> FINE : processed mutation in 54 ms.
-stderr  : 12:11:55 AM PIT >> FINE : Running mutation MutationDetails [id=MutationIdentifier [location=Location [clazz=mn.edu.must.sqat.ScholarshipCalculator, method=scholarship, methodDesc=(DIZ)I], indexes=[37], mutator=org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_ORDER_ELSE], filename=ScholarshipCalculator.java, block=[8], lineNumber=52, description=removed conditional - replaced comparison check with false, testsInOrder=[mn.edu.must.sqat.ScholarshipCalculatorTest.[engine:junit-jupiter]/[class:mn.edu.must.sqat.ScholarshipCalculatorTest]/[method:scholarship_isAlwaysValidPercent()]]]
-12:11:55 AM PIT >> FINE : MutationIdentifier [location=Location [clazz=mn.edu.must.sqat.ScholarshipCalculator, method=scholarship, methodDesc=(DIZ)I], indexes=[58], mutator=org.pitest.mutationtest.engine.gregor.mutators.ConditionalsBoundaryMutator] SURVIVED
-stderr  : 12:11:55 AM PIT >> FINE : mutating method scholarship
-stderr  : 12:11:55 AM PIT >> FINE : 1 relevant test for scholarship
-stderr  : 12:11:55 AM PIT >> FINE : replaced class with mutant in 31 ms
-stderr  : 12:11:55 AM PIT >> FINE : Running 1 units
-stderr  : 12:11:55 AM PIT >> FINE : Mutation MutationIdentifier [location=Location [clazz=mn.edu.must.sqat.ScholarshipCalculator, method=scholarship, methodDesc=(DIZ)I], indexes=[37], mutator=org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_ORDER_ELSE] detected = SURVIVED
-stderr  : 12:11:55 AM PIT >> FINE : processed mutation in 55 ms.
-stderr  : 12:11:55 AM PIT >> FINE : Running mutation MutationDetails [id=MutationIdentifier [location=Location [clazz=mn.edu.must.sqat.ScholarshipCalculator, method=gpa, methodDesc=([D)D], indexes=[4], mutator=org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_ELSE], filename=ScholarshipCalculator.java, block=[0], lineNumber=31, description=removed conditional - replaced equality check with false, testsInOrder=[mn.edu.must.sqat.ScholarshipCalculatorTest.[engine:junit-jupiter]/[class:mn.edu.must.sqat.ScholarshipCalculatorTest]/[method:gpa_isAlwaysInRange()], mn.edu.must.sqat.ScholarshipCalculatorTest.[engine:junit-jupiter]/[class:mn.edu.must.sqat.ScholarshipCalculatorTest]/[method:gpa_invalidInputs_throw()]]]
-12:11:55 AM PIT >> FINE : MutationIdentifier [location=Location [clazz=mn.edu.must.sqat.ScholarshipCalculator, method=scholarship, methodDesc=(DIZ)I], indexes=[37], mutator=org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_ORDER_ELSE] SURVIVED
-stderr  : 12:11:55 AM PIT >> FINE : mutating method gpa
-stderr  : 12:11:55 AM PIT >> FINE : 2 relevant test for gpa
-stderr  : 12:11:55 AM PIT >> FINE : replaced class with mutant in 28 ms
-stderr  : 12:11:55 AM PIT >> FINE : Running 1 units
-stderr  : 12:11:55 AM PIT >> FINE : Mutation MutationIdentifier [location=Location [clazz=mn.edu.must.sqat.ScholarshipCalculator, method=gpa, methodDesc=([D)D], indexes=[4], mutator=org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_ELSE] detected = KILLED by [mn.edu.must.sqat.ScholarshipCalculatorTest.[engine:junit-jupiter]/[class:mn.edu.must.sqat.ScholarshipCalculatorTest]/[method:gpa_isAlwaysInRange()]]
-stderr  : 12:11:55 AM PIT >> FINE : processed mutation in 56 ms.
-stderr  : 12:11:55 AM PIT >> FINE : Running mutation MutationDetails [id=MutationIdentifier [location=Location [clazz=mn.edu.must.sqat.ScholarshipCalculator, method=letterGrade, methodDesc=(D)Ljava/lang/String;], indexes=[60], mutator=org.pitest.mutationtest.engine.gregor.mutators.returns.EmptyObjectReturnValsMutator], filename=ScholarshipCalculator.java, block=[12], lineNumber=27, description=replaced return value with "" for mn/edu/must/sqat/ScholarshipCalculator::letterGrade, testsInOrder=[mn.edu.must.sqat.ScholarshipCalculatorTest.[engine:junit-jupiter]/[class:mn.edu.must.sqat.ScholarshipCalculatorTest]/[method:gpa_isAlwaysInRange()], mn.edu.must.sqat.ScholarshipCalculatorTest.[engine:junit-jupiter]/[class:mn.edu.must.sqat.ScholarshipCalculatorTest]/[method:letterGrade_returnsSomethingForAllRanges()]]]
-12:11:55 AM PIT >> FINE : MutationIdentifier [location=Location [clazz=mn.edu.must.sqat.ScholarshipCalculator, method=gpa, methodDesc=([D)D], indexes=[4], mutator=org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_ELSE] KILLED by [mn.edu.must.sqat.ScholarshipCalculatorTest.[engine:junit-jupiter]/[class:mn.edu.must.sqat.ScholarshipCalculatorTest]/[method:gpa_isAlwaysInRange()]]
-stderr  : 12:11:55 AM PIT >> FINE : mutating method letterGrade
-stderr  : 12:11:55 AM PIT >> FINE : 2 relevant test for letterGrade
-stderr  : 12:11:55 AM PIT >> FINE : replaced class with mutant in 30 ms
-stderr  : 12:11:55 AM PIT >> FINE : Running 1 units
-stderr  : 12:11:55 AM PIT >> FINE : Mutation MutationIdentifier [location=Location [clazz=mn.edu.must.sqat.ScholarshipCalculator, method=letterGrade, methodDesc=(D)Ljava/lang/String;], indexes=[60], mutator=org.pitest.mutationtest.engine.gregor.mutators.returns.EmptyObjectReturnValsMutator] detected = SURVIVED
-stderr  : 12:11:55 AM PIT >> FINE : processed mutation in 70 ms.
-stderr  : 12:11:55 AM PIT >> FINE : Running mutation MutationDetails [id=MutationIdentifier [location=Location [clazz=mn.edu.must.sqat.ScholarshipCalculator, method=letterGrade, methodDesc=(D)Ljava/lang/String;], indexes=[53], mutator=org.pitest.mutationtest.engine.gregor.mutators.ConditionalsBoundaryMutator], filename=ScholarshipCalculator.java, block=[10], lineNumber=26, description=changed conditional boundary, testsInOrder=[mn.edu.must.sqat.ScholarshipCalculatorTest.[engine:junit-jupiter]/[class:mn.edu.must.sqat.ScholarshipCalculatorTest]/[method:gpa_isAlwaysInRange()], mn.edu.must.sqat.ScholarshipCalculatorTest.[engine:junit-jupiter]/[class:mn.edu.must.sqat.ScholarshipCalculatorTest]/[method:letterGrade_returnsSomethingForAllRanges()]]]12:11:55 AM PIT >> FINE : MutationIdentifier [location=Location [clazz=mn.edu.must.sqat.ScholarshipCalculator, method=letterGrade, methodDesc=(D)Ljava/lang/String;], indexes=[60], mutator=org.pitest.mutationtest.engine.gregor.mutators.returns.EmptyObjectReturnValsMutator] SURVIVED
-
-stderr  : 12:11:55 AM PIT >> FINE : mutating method letterGrade
-stderr  : 12:11:55 AM PIT >> FINE : 2 relevant test for letterGrade
-stderr  : 12:11:55 AM PIT >> FINE : replaced class with mutant in 28 ms
-stderr  : 12:11:55 AM PIT >> FINE : Running 1 units
-12:11:55 AM PIT >> FINE : MutationIdentifier [location=Location [clazz=mn.edu.must.sqat.ScholarshipCalculator, method=letterGrade, methodDesc=(D)Ljava/lang/String;], indexes=[53], mutator=org.pitest.mutationtest.engine.gregor.mutators.ConditionalsBoundaryMutator] SURVIVED
-stderr  : 12:11:55 AM PIT >> FINE : Mutation MutationIdentifier [location=Location [clazz=mn.edu.must.sqat.ScholarshipCalculator, method=letterGrade, methodDesc=(D)Ljava/lang/String;], indexes=[53], mutator=org.pitest.mutationtest.engine.gregor.mutators.ConditionalsBoundaryMutator] detected = SURVIVED
-stderr  : 12:11:55 AM PIT >> FINE : processed mutation in 58 ms.
-stderr  : 12:11:55 AM PIT >> FINE : Running mutation MutationDetails [id=MutationIdentifier [location=Location [clazz=mn.edu.must.sqat.ScholarshipCalculator, method=letterGrade, methodDesc=(D)Ljava/lang/String;], indexes=[37], mutator=org.pitest.mutationtest.engine.gregor.mutators.returns.EmptyObjectReturnValsMutator], filename=ScholarshipCalculator.java, block=[7], lineNumber=24, description=replaced return value with "" for mn/edu/must/sqat/ScholarshipCalculator::letterGrade, testsInOrder=[mn.edu.must.sqat.ScholarshipCalculatorTest.[engine:junit-jupiter]/[class:mn.edu.must.sqat.ScholarshipCalculatorTest]/[method:gpa_isAlwaysInRange()], mn.edu.must.sqat.ScholarshipCalculatorTest.[engine:junit-jupiter]/[class:mn.edu.must.sqat.ScholarshipCalculatorTest]/[method:letterGrade_returnsSomethingForAllRanges()]]]
-stderr  : 12:11:55 AM PIT >> FINE : mutating method letterGrade
-stderr  : 12:11:55 AM PIT >> FINE : 2 relevant test for letterGrade
-stderr  : 12:11:55 AM PIT >> FINE : replaced class with mutant in 32 ms
-stderr  : 12:11:55 AM PIT >> FINE : Running 1 units
-stderr  : 12:11:55 AM PIT >> FINE : Mutation MutationIdentifier [location=Location [clazz=mn.edu.must.sqat.ScholarshipCalculator, method=letterGrade, methodDesc=(D)Ljava/lang/String;], indexes=[37], mutator=org.pitest.mutationtest.engine.gregor.mutators.returns.EmptyObjectReturnValsMutator] detected = SURVIVED
-stderr  : 12:11:55 AM PIT >> FINE : processed mutation in 63 ms.
-stderr  : 12:11:55 AM PIT >> FINE : Running mutation MutationDetails [id=MutationIdentifier [location=Location [clazz=mn.edu.must.sqat.ScholarshipCalculator, method=scholarship, methodDesc=(DIZ)I], indexes=[37], mutator=org.pitest.mutationtest.engine.gregor.mutators.ConditionalsBoundaryMutator], filename=ScholarshipCalculator.java, block=[8], lineNumber=52, description=changed conditional boundary, testsInOrder=[mn.edu.must.sqat.ScholarshipCalculatorTest.[engine:junit-jupiter]/[class:mn.edu.must.sqat.ScholarshipCalculatorTest]/[method:scholarship_isAlwaysValidPercent()]]]
-12:11:55 AM PIT >> FINE : MutationIdentifier [location=Location [clazz=mn.edu.must.sqat.ScholarshipCalculator, method=letterGrade, methodDesc=(D)Ljava/lang/String;], indexes=[37], mutator=org.pitest.mutationtest.engine.gregor.mutators.returns.EmptyObjectReturnValsMutator] SURVIVED
-stderr  : 12:11:55 AM PIT >> FINE : mutating method scholarship
-stderr  : 12:11:55 AM PIT >> FINE : 1 relevant test for scholarship
-stderr  : 12:11:55 AM PIT >> FINE : replaced class with mutant in 33 ms
-stderr  : 12:11:55 AM PIT >> FINE : Running 1 units
-stderr  : 12:11:55 AM PIT >> FINE : Mutation MutationIdentifier [location=Location [clazz=mn.edu.must.sqat.ScholarshipCalculator, method=scholarship, methodDesc=(DIZ)I], indexes=[37], mutator=org.pitest.mutationtest.engine.gregor.mutators.ConditionalsBoundaryMutator] detected = SURVIVED
-stderr  : 12:11:55 AM PIT >> FINE : processed mutation in 52 ms.
-12:11:55 AM PIT >> FINE : MutationIdentifier [location=Location [clazz=mn.edu.must.sqat.ScholarshipCalculator, method=scholarship, methodDesc=(DIZ)I], indexes=[37], mutator=org.pitest.mutationtest.engine.gregor.mutators.ConditionalsBoundaryMutator] SURVIVED
-stderr  : 12:11:55 AM PIT >> FINE : Running mutation MutationDetails [id=MutationIdentifier [location=Location [clazz=mn.edu.must.sqat.ScholarshipCalculator, method=scholarship, methodDesc=(DIZ)I], indexes=[58], mutator=org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_ORDER_ELSE], filename=ScholarshipCalculator.java, block=[13], lineNumber=54, description=removed conditional - replaced comparison check with false, testsInOrder=[mn.edu.must.sqat.ScholarshipCalculatorTest.[engine:junit-jupiter]/[class:mn.edu.must.sqat.ScholarshipCalculatorTest]/[method:scholarship_isAlwaysValidPercent()]]]
-stderr  : 12:11:55 AM PIT >> FINE : mutating method scholarship
-stderr  : 12:11:55 AM PIT >> FINE : 1 relevant test for scholarship
-stderr  : 12:11:55 AM PIT >> FINE : replaced class with mutant in 37 ms
-stderr  : 12:11:55 AM PIT >> FINE : Running 1 units
-stderr  : 12:11:55 AM PIT >> FINE : Mutation MutationIdentifier [location=Location [clazz=mn.edu.must.sqat.ScholarshipCalculator, method=scholarship, methodDesc=(DIZ)I], indexes=[58], mutator=org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_ORDER_ELSE] detected = SURVIVED12:11:55 AM PIT >> FINE : MutationIdentifier [location=Location [clazz=mn.edu.must.sqat.ScholarshipCalculator, method=scholarship, methodDesc=(DIZ)I], indexes=[58], mutator=org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_ORDER_ELSE] SURVIVED
-
-stderr  : 12:11:55 AM PIT >> FINE : processed mutation in 67 ms.
-stderr  : 12:11:55 AM PIT >> FINE : Running mutation MutationDetails [id=MutationIdentifier [location=Location [clazz=mn.edu.must.sqat.ScholarshipCalculator, method=letterGrade, methodDesc=(D)Ljava/lang/String;], indexes=[26], mutator=org.pitest.mutationtest.engine.gregor.mutators.ConditionalsBoundaryMutator], filename=ScholarshipCalculator.java, block=[4], lineNumber=23, description=changed conditional boundary, testsInOrder=[mn.edu.must.sqat.ScholarshipCalculatorTest.[engine:junit-jupiter]/[class:mn.edu.must.sqat.ScholarshipCalculatorTest]/[method:gpa_isAlwaysInRange()], mn.edu.must.sqat.ScholarshipCalculatorTest.[engine:junit-jupiter]/[class:mn.edu.must.sqat.ScholarshipCalculatorTest]/[method:letterGrade_returnsSomethingForAllRanges()]]]
-stderr  : 12:11:55 AM PIT >> FINE : mutating method letterGrade
-stderr  : 12:11:55 AM PIT >> FINE : 2 relevant test for letterGrade
-stderr  : 12:11:55 AM PIT >> FINE : replaced class with mutant in 49 ms
-stderr  : 12:11:55 AM PIT >> FINE : Running 1 units
-stderr  : 12:11:55 AM PIT >> FINE : Mutation MutationIdentifier [location=Location [clazz=mn.edu.must.sqat.ScholarshipCalculator, method=letterGrade, methodDesc=(D)Ljava/lang/String;], indexes=[26], mutator=org.pitest.mutationtest.engine.gregor.mutators.ConditionalsBoundaryMutator] detected = SURVIVED
-stderr  : 12:11:55 AM PIT >> FINE : processed mutation in 85 ms.
-stderr  : 12:11:55 AM PIT >> FINE : Running mutation MutationDetails [id=MutationIdentifier [location=Location [clazz=mn.edu.must.sqat.ScholarshipCalculator, method=scholarship, methodDesc=(DIZ)I], indexes=[6], mutator=org.pitest.mutationtest.engine.gregor.mutators.ConditionalsBoundaryMutator], filename=ScholarshipCalculator.java, block=[0], lineNumber=48, description=changed conditional boundary, testsInOrder=[mn.edu.must.sqat.ScholarshipCalculatorTest.[engine:junit-jupiter]/[class:mn.edu.must.sqat.ScholarshipCalculatorTest]/[method:scholarship_isAlwaysValidPercent()], mn.edu.must.sqat.ScholarshipCalculatorTest.[engine:junit-jupiter]/[class:mn.edu.must.sqat.ScholarshipCalculatorTest]/[method:scholarship_invalidInputs_throw()]]]
-12:11:55 AM PIT >> FINE : MutationIdentifier [location=Location [clazz=mn.edu.must.sqat.ScholarshipCalculator, method=letterGrade, methodDesc=(D)Ljava/lang/String;], indexes=[26], mutator=org.pitest.mutationtest.engine.gregor.mutators.ConditionalsBoundaryMutator] SURVIVED
-stderr  : 12:11:55 AM PIT >> FINE : mutating method scholarship
-stderr  : 12:11:55 AM PIT >> FINE : 2 relevant test for scholarship
-stderr  : 12:11:55 AM PIT >> FINE : replaced class with mutant in 30 ms
-stderr  : 12:11:55 AM PIT >> FINE : Running 1 units
-stderr  : 12:11:55 AM PIT >> FINE : Mutation MutationIdentifier [location=Location [clazz=mn.edu.must.sqat.ScholarshipCalculator, method=scholarship, methodDesc=(DIZ)I], indexes=[6], mutator=org.pitest.mutationtest.engine.gregor.mutators.ConditionalsBoundaryMutator] detected = SURVIVED
-stderr  : 12:11:55 AM PIT >> FINE : processed mutation in 57 ms.
-stderr  : 12:11:55 AM PIT >> FINE : Running mutation MutationDetails [id=MutationIdentifier [location=Location [clazz=mn.edu.must.sqat.ScholarshipCalculator, method=gpa, methodDesc=([D)D], indexes=[94], mutator=org.pitest.mutationtest.engine.gregor.mutators.MathMutator], filename=ScholarshipCalculator.java, block=[22], lineNumber=37, description=Replaced double addition with subtraction, testsInOrder=[mn.edu.must.sqat.ScholarshipCalculatorTest.[engine:junit-jupiter]/[class:mn.edu.must.sqat.ScholarshipCalculatorTest]/[method:gpa_isAlwaysInRange()]]]
-12:11:55 AM PIT >> FINE : MutationIdentifier [location=Location [clazz=mn.edu.must.sqat.ScholarshipCalculator, method=scholarship, methodDesc=(DIZ)I], indexes=[6], mutator=org.pitest.mutationtest.engine.gregor.mutators.ConditionalsBoundaryMutator] SURVIVED
-stderr  : 12:11:55 AM PIT >> FINE : mutating method gpa
-stderr  : 12:11:55 AM PIT >> FINE : 1 relevant test for gpa
-stderr  : 12:11:55 AM PIT >> FINE : replaced class with mutant in 26 ms
-stderr  : 12:11:55 AM PIT >> FINE : Running 1 units
-stderr  : 12:11:55 AM PIT >> FINE : Mutation MutationIdentifier [location=Location [clazz=mn.edu.must.sqat.ScholarshipCalculator, method=gpa, methodDesc=([D)D], indexes=[94], mutator=org.pitest.mutationtest.engine.gregor.mutators.MathMutator] detected = KILLED by [mn.edu.must.sqat.ScholarshipCalculatorTest.[engine:junit-jupiter]/[class:mn.edu.must.sqat.ScholarshipCalculatorTest]/[method:gpa_isAlwaysInRange()]]
-stderr  : 12:11:55 AM PIT >> FINE : processed mutation in 46 ms.
-stderr  : 12:11:55 AM PIT >> FINE : Running mutation MutationDetails [id=MutationIdentifier [location=Location [clazz=mn.edu.must.sqat.ScholarshipCalculator, method=scholarship, methodDesc=(DIZ)I], indexes=[46], mutator=org.pitest.mutationtest.engine.gregor.mutators.ConditionalsBoundaryMutator], filename=ScholarshipCalculator.java, block=[10], lineNumber=53, description=changed conditional boundary, testsInOrder=[mn.edu.must.sqat.ScholarshipCalculatorTest.[engine:junit-jupiter]/[class:mn.edu.must.sqat.ScholarshipCalculatorTest]/[method:scholarship_isAlwaysValidPercent()]]]
-12:11:55 AM PIT >> FINE : MutationIdentifier [location=Location [clazz=mn.edu.must.sqat.ScholarshipCalculator, method=gpa, methodDesc=([D)D], indexes=[94], mutator=org.pitest.mutationtest.engine.gregor.mutators.MathMutator] KILLED by [mn.edu.must.sqat.ScholarshipCalculatorTest.[engine:junit-jupiter]/[class:mn.edu.must.sqat.ScholarshipCalculatorTest]/[method:gpa_isAlwaysInRange()]]
-stderr  : 12:11:55 AM PIT >> FINE : mutating method scholarship
-stderr  : 12:11:55 AM PIT >> FINE : 1 relevant test for scholarship
-stderr  : 12:11:55 AM PIT >> FINE : replaced class with mutant in 36 ms
-stderr  : 12:11:55 AM PIT >> FINE : Running 1 units
-12:11:55 AM PIT >> FINE : MutationIdentifier [location=Location [clazz=mn.edu.must.sqat.ScholarshipCalculator, method=scholarship, methodDesc=(DIZ)I], indexes=[46], mutator=org.pitest.mutationtest.engine.gregor.mutators.ConditionalsBoundaryMutator] SURVIVED
-stderr  : 12:11:55 AM PIT >> FINE : Mutation MutationIdentifier [location=Location [clazz=mn.edu.must.sqat.ScholarshipCalculator, method=scholarship, methodDesc=(DIZ)I], indexes=[46], mutator=org.pitest.mutationtest.engine.gregor.mutators.ConditionalsBoundaryMutator] detected = SURVIVED
-stderr  : 12:11:55 AM PIT >> FINE : processed mutation in 53 ms.
-stderr  : 12:11:55 AM PIT >> FINE : Running mutation MutationDetails [id=MutationIdentifier [location=Location [clazz=mn.edu.must.sqat.ScholarshipCalculator, method=scholarship, methodDesc=(DIZ)I], indexes=[46], mutator=org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_ORDER_ELSE], filename=ScholarshipCalculator.java, block=[10], lineNumber=53, description=removed conditional - replaced comparison check with false, testsInOrder=[mn.edu.must.sqat.ScholarshipCalculatorTest.[engine:junit-jupiter]/[class:mn.edu.must.sqat.ScholarshipCalculatorTest]/[method:scholarship_isAlwaysValidPercent()]]]
-stderr  : 12:11:55 AM PIT >> FINE : mutating method scholarship
-stderr  : 12:11:55 AM PIT >> FINE : 1 relevant test for scholarship
-stderr  : 12:11:55 AM PIT >> FINE : replaced class with mutant in 30 ms
-stderr  : 12:11:55 AM PIT >> FINE : Running 1 units
-stderr  : 12:11:55 AM PIT >> FINE : Mutation MutationIdentifier [location=Location [clazz=mn.edu.must.sqat.ScholarshipCalculator, method=scholarship, methodDesc=(DIZ)I], indexes=[46], mutator=org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_ORDER_ELSE] detected = SURVIVED
-stderr  : 12:11:55 AM PIT >> FINE : processed mutation in 51 ms.
-12:11:55 AM PIT >> FINE : MutationIdentifier [location=Location [clazz=mn.edu.must.sqat.ScholarshipCalculator, method=scholarship, methodDesc=(DIZ)I], indexes=[46], mutator=org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_ORDER_ELSE] SURVIVED
-stderr  : 12:11:55 AM PIT >> FINE : Running mutation MutationDetails [id=MutationIdentifier [location=Location [clazz=mn.edu.must.sqat.ScholarshipCalculator, method=letterGrade, methodDesc=(D)Ljava/lang/String;], indexes=[6], mutator=org.pitest.mutationtest.engine.gregor.mutators.ConditionalsBoundaryMutator], filename=ScholarshipCalculator.java, block=[0], lineNumber=20, description=changed conditional boundary, testsInOrder=[mn.edu.must.sqat.ScholarshipCalculatorTest.[engine:junit-jupiter]/[class:mn.edu.must.sqat.ScholarshipCalculatorTest]/[method:gpa_isAlwaysInRange()], mn.edu.must.sqat.ScholarshipCalculatorTest.[engine:junit-jupiter]/[class:mn.edu.must.sqat.ScholarshipCalculatorTest]/[method:letterGrade_returnsSomethingForAllRanges()], mn.edu.must.sqat.ScholarshipCalculatorTest.[engine:junit-jupiter]/[class:mn.edu.must.sqat.ScholarshipCalculatorTest]/[method:letterGrade_invalidInputs_throw()]]]
-stderr  : 12:11:55 AM PIT >> FINE : mutating method letterGrade
-stderr  : 12:11:55 AM PIT >> FINE : 3 relevant test for letterGrade
-stderr  : 12:11:55 AM PIT >> FINE : replaced class with mutant in 32 ms
-stderr  : 12:11:55 AM PIT >> FINE : Running 1 units
-stderr  : 12:11:55 AM PIT >> FINE : Mutation MutationIdentifier [location=Location [clazz=mn.edu.must.sqat.ScholarshipCalculator, method=letterGrade, methodDesc=(D)Ljava/lang/String;], indexes=[6], mutator=org.pitest.mutationtest.engine.gregor.mutators.ConditionalsBoundaryMutator] detected = SURVIVED
-stderr  : 12:11:55 AM PIT >> FINE : processed mutation in 68 ms.
-stderr  : 12:11:55 AM PIT >> FINE : Running mutation MutationDetails [id=MutationIdentifier [location=Location [clazz=mn.edu.must.sqat.ScholarshipCalculator, method=letterGrade, methodDesc=(D)Ljava/lang/String;], indexes=[55], mutator=org.pitest.mutationtest.engine.gregor.mutators.returns.EmptyObjectReturnValsMutator], filename=ScholarshipCalculator.java, block=[11], lineNumber=26, description=replaced return value with "" for mn/edu/must/sqat/ScholarshipCalculator::letterGrade, testsInOrder=[mn.edu.must.sqat.ScholarshipCalculatorTest.[engine:junit-jupiter]/[class:mn.edu.must.sqat.ScholarshipCalculatorTest]/[method:gpa_isAlwaysInRange()], mn.edu.must.sqat.ScholarshipCalculatorTest.[engine:junit-jupiter]/[class:mn.edu.must.sqat.ScholarshipCalculatorTest]/[method:letterGrade_returnsSomethingForAllRanges()]]]
-12:11:55 AM PIT >> FINE : MutationIdentifier [location=Location [clazz=mn.edu.must.sqat.ScholarshipCalculator, method=letterGrade, methodDesc=(D)Ljava/lang/String;], indexes=[6], mutator=org.pitest.mutationtest.engine.gregor.mutators.ConditionalsBoundaryMutator] SURVIVED
-stderr  : 12:11:55 AM PIT >> FINE : mutating method letterGrade
-stderr  : 12:11:55 AM PIT >> FINE : 2 relevant test for letterGrade
-stderr  : 12:11:55 AM PIT >> FINE : replaced class with mutant in 43 ms
-stderr  : 12:11:55 AM PIT >> FINE : Running 1 units
-stderr  : 12:11:56 AM PIT >> FINE : Mutation MutationIdentifier [location=Location [clazz=mn.edu.must.sqat.ScholarshipCalculator, method=letterGrade, methodDesc=(D)Ljava/lang/String;], indexes=[55], mutator=org.pitest.mutationtest.engine.gregor.mutators.returns.EmptyObjectReturnValsMutator] detected = SURVIVED
-stderr  : 12:11:56 AM PIT >> FINE : processed mutation in 72 ms.
-stderr  : 12:11:56 AM PIT >> FINE : Running mutation MutationDetails [id=MutationIdentifier [location=Location [clazz=mn.edu.must.sqat.ScholarshipCalculator, method=scholarship, methodDesc=(DIZ)I], indexes=[25], mutator=org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_ELSE], filename=ScholarshipCalculator.java, block=[5], lineNumber=51, description=removed conditional - replaced equality check with false, testsInOrder=[mn.edu.must.sqat.ScholarshipCalculatorTest.[engine:junit-jupiter]/[class:mn.edu.must.sqat.ScholarshipCalculatorTest]/[method:scholarship_isAlwaysValidPercent()]]]
-12:11:56 AM PIT >> FINE : MutationIdentifier [location=Location [clazz=mn.edu.must.sqat.ScholarshipCalculator, method=letterGrade, methodDesc=(D)Ljava/lang/String;], indexes=[55], mutator=org.pitest.mutationtest.engine.gregor.mutators.returns.EmptyObjectReturnValsMutator] SURVIVED
-stderr  : 12:11:56 AM PIT >> FINE : mutating method scholarship
-stderr  : 12:11:56 AM PIT >> FINE : 1 relevant test for scholarship
-stderr  : 12:11:56 AM PIT >> FINE : replaced class with mutant in 34 ms
-stderr  : 12:11:56 AM PIT >> FINE : Running 1 units
-stderr  : 12:11:56 AM PIT >> FINE : Mutation MutationIdentifier [location=Location [clazz=mn.edu.must.sqat.ScholarshipCalculator, method=scholarship, methodDesc=(DIZ)I], indexes=[25], mutator=org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_ELSE] detected = SURVIVED
-stderr  : 12:11:56 AM PIT >> FINE : processed mutation in 50 ms.
-stderr  : 12:11:56 AM PIT >> FINE : Running mutation MutationDetails [id=MutationIdentifier [location=Location [clazz=mn.edu.must.sqat.ScholarshipCalculator, method=letterGrade, methodDesc=(D)Ljava/lang/String;], indexes=[10], mutator=org.pitest.mutationtest.engine.gregor.mutators.ConditionalsBoundaryMutator], filename=ScholarshipCalculator.java, block=[1], lineNumber=20, description=changed conditional boundary, testsInOrder=[mn.edu.must.sqat.ScholarshipCalculatorTest.[engine:junit-jupiter]/[class:mn.edu.must.sqat.ScholarshipCalculatorTest]/[method:gpa_isAlwaysInRange()], mn.edu.must.sqat.ScholarshipCalculatorTest.[engine:junit-jupiter]/[class:mn.edu.must.sqat.ScholarshipCalculatorTest]/[method:letterGrade_returnsSomethingForAllRanges()], mn.edu.must.sqat.ScholarshipCalculatorTest.[engine:junit-jupiter]/[class:mn.edu.must.sqat.ScholarshipCalculatorTest]/[method:letterGrade_invalidInputs_throw()]]]
-12:11:56 AM PIT >> FINE : MutationIdentifier [location=Location [clazz=mn.edu.must.sqat.ScholarshipCalculator, method=scholarship, methodDesc=(DIZ)I], indexes=[25], mutator=org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_ELSE] SURVIVED
-stderr  : 12:11:56 AM PIT >> FINE : mutating method letterGrade
-stderr  : 12:11:56 AM PIT >> FINE : 3 relevant test for letterGrade
-stderr  : 12:11:56 AM PIT >> FINE : replaced class with mutant in 31 ms
-stderr  : 12:11:56 AM PIT >> FINE : Running 1 units
-12:11:56 AM PIT >> FINE : MutationIdentifier [location=Location [clazz=mn.edu.must.sqat.ScholarshipCalculator, method=letterGrade, methodDesc=(D)Ljava/lang/String;], indexes=[10], mutator=org.pitest.mutationtest.engine.gregor.mutators.ConditionalsBoundaryMutator] SURVIVED
-stderr  : 12:11:56 AM PIT >> FINE : Mutation MutationIdentifier [location=Location [clazz=mn.edu.must.sqat.ScholarshipCalculator, method=letterGrade, methodDesc=(D)Ljava/lang/String;], indexes=[10], mutator=org.pitest.mutationtest.engine.gregor.mutators.ConditionalsBoundaryMutator] detected = SURVIVED
-stderr  : 12:11:56 AM PIT >> FINE : processed mutation in 65 ms.
-stderr  : 12:11:56 AM PIT >> FINE : Running mutation MutationDetails [id=MutationIdentifier [location=Location [clazz=mn.edu.must.sqat.ScholarshipCalculator, method=gpa, methodDesc=([D)D], indexes=[110], mutator=org.pitest.mutationtest.engine.gregor.mutators.MathMutator], filename=ScholarshipCalculator.java, block=[24], lineNumber=39, description=Replaced double addition with subtraction, testsInOrder=[mn.edu.must.sqat.ScholarshipCalculatorTest.[engine:junit-jupiter]/[class:mn.edu.must.sqat.ScholarshipCalculatorTest]/[method:gpa_isAlwaysInRange()]]]
-stderr  : 12:11:56 AM PIT >> FINE : mutating method gpa
-stderr  : 12:11:56 AM PIT >> FINE : 1 relevant test for gpa
-stderr  : 12:11:56 AM PIT >> FINE : replaced class with mutant in 31 ms
-stderr  : 12:11:56 AM PIT >> FINE : Running 1 units
-12:11:56 AM PIT >> FINE : MutationIdentifier [location=Location [clazz=mn.edu.must.sqat.ScholarshipCalculator, method=gpa, methodDesc=([D)D], indexes=[110], mutator=org.pitest.mutationtest.engine.gregor.mutators.MathMutator] KILLED by [mn.edu.must.sqat.ScholarshipCalculatorTest.[engine:junit-jupiter]/[class:mn.edu.must.sqat.ScholarshipCalculatorTest]/[method:gpa_isAlwaysInRange()]]
-stderr  : 12:11:56 AM PIT >> FINE : Mutation MutationIdentifier [location=Location [clazz=mn.edu.must.sqat.ScholarshipCalculator, method=gpa, methodDesc=([D)D], indexes=[110], mutator=org.pitest.mutationtest.engine.gregor.mutators.MathMutator] detected = KILLED by [mn.edu.must.sqat.ScholarshipCalculatorTest.[engine:junit-jupiter]/[class:mn.edu.must.sqat.ScholarshipCalculatorTest]/[method:gpa_isAlwaysInRange()]]
-stderr  : 12:11:56 AM PIT >> FINE : processed mutation in 54 ms.
-stderr  : 12:11:56 AM PIT >> FINE : Running mutation MutationDetails [id=MutationIdentifier [location=Location [clazz=mn.edu.must.sqat.ScholarshipCalculator, method=letterGrade, methodDesc=(D)Ljava/lang/String;], indexes=[10], mutator=org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_ORDER_ELSE], filename=ScholarshipCalculator.java, block=[1], lineNumber=20, description=removed conditional - replaced comparison check with false, testsInOrder=[mn.edu.must.sqat.ScholarshipCalculatorTest.[engine:junit-jupiter]/[class:mn.edu.must.sqat.ScholarshipCalculatorTest]/[method:gpa_isAlwaysInRange()], mn.edu.must.sqat.ScholarshipCalculatorTest.[engine:junit-jupiter]/[class:mn.edu.must.sqat.ScholarshipCalculatorTest]/[method:letterGrade_returnsSomethingForAllRanges()], mn.edu.must.sqat.ScholarshipCalculatorTest.[engine:junit-jupiter]/[class:mn.edu.must.sqat.ScholarshipCalculatorTest]/[method:letterGrade_invalidInputs_throw()]]]
-stderr  : 12:11:56 AM PIT >> FINE : mutating method letterGrade
-stderr  : 12:11:56 AM PIT >> FINE : 3 relevant test for letterGrade
-stderr  : 12:11:56 AM PIT >> FINE : replaced class with mutant in 40 ms
-stderr  : 12:11:56 AM PIT >> FINE : Running 1 units
-12:11:56 AM PIT >> FINE : MutationIdentifier [location=Location [clazz=mn.edu.must.sqat.ScholarshipCalculator, method=letterGrade, methodDesc=(D)Ljava/lang/String;], indexes=[10], mutator=org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_ORDER_ELSE] KILLED by [mn.edu.must.sqat.ScholarshipCalculatorTest.[engine:junit-jupiter]/[class:mn.edu.must.sqat.ScholarshipCalculatorTest]/[method:letterGrade_invalidInputs_throw()]]
-stderr  : 12:11:56 AM PIT >> FINE : Mutation MutationIdentifier [location=Location [clazz=mn.edu.must.sqat.ScholarshipCalculator, method=letterGrade, methodDesc=(D)Ljava/lang/String;], indexes=[10], mutator=org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_ORDER_ELSE] detected = KILLED by [mn.edu.must.sqat.ScholarshipCalculatorTest.[engine:junit-jupiter]/[class:mn.edu.must.sqat.ScholarshipCalculatorTest]/[method:letterGrade_invalidInputs_throw()]]
-stderr  : 12:11:56 AM PIT >> FINE : processed mutation in 82 ms.
-stderr  : 12:11:56 AM PIT >> FINE : Running mutation MutationDetails [id=MutationIdentifier [location=Location [clazz=mn.edu.must.sqat.ScholarshipCalculator, method=scholarship, methodDesc=(DIZ)I], indexes=[60], mutator=org.pitest.mutationtest.engine.gregor.mutators.returns.PrimitiveReturnsMutator], filename=ScholarshipCalculator.java, block=[14], lineNumber=54, description=replaced int return with 0 for mn/edu/must/sqat/ScholarshipCalculator::scholarship, testsInOrder=[mn.edu.must.sqat.ScholarshipCalculatorTest.[engine:junit-jupiter]/[class:mn.edu.must.sqat.ScholarshipCalculatorTest]/[method:scholarship_isAlwaysValidPercent()]]]
-stderr  : 12:11:56 AM PIT >> FINE : mutating method scholarship
-stderr  : 12:11:56 AM PIT >> FINE : 1 relevant test for scholarship
-stderr  : 12:11:56 AM PIT >> FINE : replaced class with mutant in 34 ms
-stderr  : 12:11:56 AM PIT >> FINE : Running 1 units
-stderr  : 12:11:56 AM PIT >> FINE : Mutation MutationIdentifier [location=Location [clazz=mn.edu.must.sqat.ScholarshipCalculator, method=scholarship, methodDesc=(DIZ)I], indexes=[60], mutator=org.pitest.mutationtest.engine.gregor.mutators.returns.PrimitiveReturnsMutator] detected = SURVIVED
-stderr  : 12:11:56 AM PIT >> FINE : processed mutation in 51 ms.
-stderr  : 12:11:56 AM PIT >> FINE : Running mutation MutationDetails [id=MutationIdentifier [location=Location [clazz=mn.edu.must.sqat.ScholarshipCalculator, method=letterGrade, methodDesc=(D)Ljava/lang/String;], indexes=[35], mutator=org.pitest.mutationtest.engine.gregor.mutators.ConditionalsBoundaryMutator], filename=ScholarshipCalculator.java, block=[6], lineNumber=24, description=changed conditional boundary, testsInOrder=[mn.edu.must.sqat.ScholarshipCalculatorTest.[engine:junit-jupiter]/[class:mn.edu.must.sqat.ScholarshipCalculatorTest]/[method:gpa_isAlwaysInRange()], mn.edu.must.sqat.ScholarshipCalculatorTest.[engine:junit-jupiter]/[class:mn.edu.must.sqat.ScholarshipCalculatorTest]/[method:letterGrade_returnsSomethingForAllRanges()]]]
-12:11:56 AM PIT >> FINE : MutationIdentifier [location=Location [clazz=mn.edu.must.sqat.ScholarshipCalculator, method=scholarship, methodDesc=(DIZ)I], indexes=[60], mutator=org.pitest.mutationtest.engine.gregor.mutators.returns.PrimitiveReturnsMutator] SURVIVED
-stderr  : 12:11:56 AM PIT >> FINE : mutating method letterGrade
-stderr  : 12:11:56 AM PIT >> FINE : 2 relevant test for letterGrade
-stderr  : 12:11:56 AM PIT >> FINE : replaced class with mutant in 31 ms
-stderr  : 12:11:56 AM PIT >> FINE : Running 1 units
-stderr  : 12:11:56 AM PIT >> FINE : Mutation MutationIdentifier [location=Location [clazz=mn.edu.must.sqat.ScholarshipCalculator, method=letterGrade, methodDesc=(D)Ljava/lang/String;], indexes=[35], mutator=org.pitest.mutationtest.engine.gregor.mutators.ConditionalsBoundaryMutator] detected = SURVIVED
-stderr  : 12:11:56 AM PIT >> FINE : processed mutation in 54 ms.
-stderr  : 12:11:56 AM PIT >> FINE : Running mutation MutationDetails [id=MutationIdentifier [location=Location [clazz=mn.edu.must.sqat.ScholarshipCalculator, method=scholarship, methodDesc=(DIZ)I], indexes=[34], mutator=org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_ORDER_ELSE], filename=ScholarshipCalculator.java, block=[7], lineNumber=52, description=removed conditional - replaced comparison check with false, testsInOrder=[mn.edu.must.sqat.ScholarshipCalculatorTest.[engine:junit-jupiter]/[class:mn.edu.must.sqat.ScholarshipCalculatorTest]/[method:scholarship_isAlwaysValidPercent()]]]
-12:11:56 AM PIT >> FINE : MutationIdentifier [location=Location [clazz=mn.edu.must.sqat.ScholarshipCalculator, method=letterGrade, methodDesc=(D)Ljava/lang/String;], indexes=[35], mutator=org.pitest.mutationtest.engine.gregor.mutators.ConditionalsBoundaryMutator] SURVIVED
-stderr  : 12:11:56 AM PIT >> FINE : mutating method scholarship
-stderr  : 12:11:56 AM PIT >> FINE : 1 relevant test for scholarship
-stderr  : 12:11:56 AM PIT >> FINE : replaced class with mutant in 33 ms
-stderr  : 12:11:56 AM PIT >> FINE : Running 1 units
-stderr  : 12:11:56 AM PIT >> FINE : Mutation MutationIdentifier [location=Location [clazz=mn.edu.must.sqat.ScholarshipCalculator, method=scholarship, methodDesc=(DIZ)I], indexes=[34], mutator=org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_ORDER_ELSE] detected = SURVIVED
-stderr  : 12:11:56 AM PIT >> FINE : processed mutation in 50 ms.
-stderr  : 12:11:56 AM PIT >> FINE : Running mutation MutationDetails [id=MutationIdentifier [location=Location [clazz=mn.edu.must.sqat.ScholarshipCalculator, method=gpa, methodDesc=([D)D], indexes=[7], mutator=org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_ELSE], filename=ScholarshipCalculator.java, block=[1], lineNumber=31, description=removed conditional - replaced equality check with false, testsInOrder=[mn.edu.must.sqat.ScholarshipCalculatorTest.[engine:junit-jupiter]/[class:mn.edu.must.sqat.ScholarshipCalculatorTest]/[method:gpa_isAlwaysInRange()], mn.edu.must.sqat.ScholarshipCalculatorTest.[engine:junit-jupiter]/[class:mn.edu.must.sqat.ScholarshipCalculatorTest]/[method:gpa_invalidInputs_throw()]]]
-12:11:56 AM PIT >> FINE : MutationIdentifier [location=Location [clazz=mn.edu.must.sqat.ScholarshipCalculator, method=scholarship, methodDesc=(DIZ)I], indexes=[34], mutator=org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_ORDER_ELSE] SURVIVED
-stderr  : 12:11:56 AM PIT >> FINE : mutating method gpa
-stderr  : 12:11:56 AM PIT >> FINE : 2 relevant test for gpa
-stderr  : 12:11:56 AM PIT >> FINE : replaced class with mutant in 36 ms
-stderr  : 12:11:56 AM PIT >> FINE : Running 1 units
-stderr  : 12:11:56 AM PIT >> FINE : Mutation MutationIdentifier [location=Location [clazz=mn.edu.must.sqat.ScholarshipCalculator, method=gpa, methodDesc=([D)D], indexes=[7], mutator=org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_ELSE] detected = KILLED by [mn.edu.must.sqat.ScholarshipCalculatorTest.[engine:junit-jupiter]/[class:mn.edu.must.sqat.ScholarshipCalculatorTest]/[method:gpa_invalidInputs_throw()]]
-stderr  : 12:11:56 AM PIT >> FINE : processed mutation in 67 ms.
-12:11:56 AM PIT >> FINE : MutationIdentifier [location=Location [clazz=mn.edu.must.sqat.ScholarshipCalculator, method=gpa, methodDesc=([D)D], indexes=[7], mutator=org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_ELSE] KILLED by [mn.edu.must.sqat.ScholarshipCalculatorTest.[engine:junit-jupiter]/[class:mn.edu.must.sqat.ScholarshipCalculatorTest]/[method:gpa_invalidInputs_throw()]]
-stderr  : 12:11:56 AM PIT >> FINE : Running mutation MutationDetails [id=MutationIdentifier [location=Location [clazz=mn.edu.must.sqat.ScholarshipCalculator, method=letterGrade, methodDesc=(D)Ljava/lang/String;], indexes=[28], mutator=org.pitest.mutationtest.engine.gregor.mutators.returns.EmptyObjectReturnValsMutator], filename=ScholarshipCalculator.java, block=[5], lineNumber=23, description=replaced return value with "" for mn/edu/must/sqat/ScholarshipCalculator::letterGrade, testsInOrder=[mn.edu.must.sqat.ScholarshipCalculatorTest.[engine:junit-jupiter]/[class:mn.edu.must.sqat.ScholarshipCalculatorTest]/[method:gpa_isAlwaysInRange()], mn.edu.must.sqat.ScholarshipCalculatorTest.[engine:junit-jupiter]/[class:mn.edu.must.sqat.ScholarshipCalculatorTest]/[method:letterGrade_returnsSomethingForAllRanges()]]]
-stderr  : 12:11:56 AM PIT >> FINE : mutating method letterGrade
-stderr  : 12:11:56 AM PIT >> FINE : 2 relevant test for letterGrade
-stderr  : 12:11:56 AM PIT >> FINE : replaced class with mutant in 43 ms
-stderr  : 12:11:56 AM PIT >> FINE : Running 1 units
-stderr  : 12:11:56 AM PIT >> FINE : Mutation MutationIdentifier [location=Location [clazz=mn.edu.must.sqat.ScholarshipCalculator, method=letterGrade, methodDesc=(D)Ljava/lang/String;], indexes=[28], mutator=org.pitest.mutationtest.engine.gregor.mutators.returns.EmptyObjectReturnValsMutator] detected = SURVIVED
-stderr  : 12:11:56 AM PIT >> FINE : processed mutation in 77 ms.
-12:11:56 AM PIT >> FINE : MutationIdentifier [location=Location [clazz=mn.edu.must.sqat.ScholarshipCalculator, method=letterGrade, methodDesc=(D)Ljava/lang/String;], indexes=[28], mutator=org.pitest.mutationtest.engine.gregor.mutators.returns.EmptyObjectReturnValsMutator] SURVIVED
-stderr  : 12:11:56 AM PIT >> FINE : Running mutation MutationDetails [id=MutationIdentifier [location=Location [clazz=mn.edu.must.sqat.ScholarshipCalculator, method=gpa, methodDesc=([D)D], indexes=[133], mutator=org.pitest.mutationtest.engine.gregor.mutators.MathMutator], filename=ScholarshipCalculator.java, block=[27], lineNumber=44, description=Replaced double division with multiplication, testsInOrder=[mn.edu.must.sqat.ScholarshipCalculatorTest.[engine:junit-jupiter]/[class:mn.edu.must.sqat.ScholarshipCalculatorTest]/[method:gpa_isAlwaysInRange()]]]
-stderr  : 12:11:56 AM PIT >> FINE : mutating method gpa
-stderr  : 12:11:56 AM PIT >> FINE : 1 relevant test for gpa
-stderr  : 12:11:56 AM PIT >> FINE : replaced class with mutant in 47 ms
-stderr  : 12:11:56 AM PIT >> FINE : Running 1 units
-12:11:56 AM PIT >> FINE : MutationIdentifier [location=Location [clazz=mn.edu.must.sqat.ScholarshipCalculator, method=gpa, methodDesc=([D)D], indexes=[133], mutator=org.pitest.mutationtest.engine.gregor.mutators.MathMutator] KILLED by [mn.edu.must.sqat.ScholarshipCalculatorTest.[engine:junit-jupiter]/[class:mn.edu.must.sqat.ScholarshipCalculatorTest]/[method:gpa_isAlwaysInRange()]]
-stderr  : 12:11:56 AM PIT >> FINE : Mutation MutationIdentifier [location=Location [clazz=mn.edu.must.sqat.ScholarshipCalculator, method=gpa, methodDesc=([D)D], indexes=[133], mutator=org.pitest.mutationtest.engine.gregor.mutators.MathMutator] detected = KILLED by [mn.edu.must.sqat.ScholarshipCalculatorTest.[engine:junit-jupiter]/[class:mn.edu.must.sqat.ScholarshipCalculatorTest]/[method:gpa_isAlwaysInRange()]]
-stderr  : 12:11:56 AM PIT >> FINE : processed mutation in 73 ms.
-stderr  : 12:11:56 AM PIT >> FINE : Running mutation MutationDetails [id=MutationIdentifier [location=Location [clazz=mn.edu.must.sqat.ScholarshipCalculator, method=gpa, methodDesc=([D)D], indexes=[102], mutator=org.pitest.mutationtest.engine.gregor.mutators.MathMutator], filename=ScholarshipCalculator.java, block=[23], lineNumber=38, description=Replaced double addition with subtraction, testsInOrder=[mn.edu.must.sqat.ScholarshipCalculatorTest.[engine:junit-jupiter]/[class:mn.edu.must.sqat.ScholarshipCalculatorTest]/[method:gpa_isAlwaysInRange()]]]
-stderr  : 12:11:56 AM PIT >> FINE : mutating method gpa
-stderr  : 12:11:56 AM PIT >> FINE : 1 relevant test for gpa
-stderr  : 12:11:56 AM PIT >> FINE : replaced class with mutant in 44 ms
-stderr  : 12:11:56 AM PIT >> FINE : Running 1 units
-stderr  : 12:11:56 AM PIT >> FINE : Mutation MutationIdentifier [location=Location [clazz=mn.edu.must.sqat.ScholarshipCalculator, method=gpa, methodDesc=([D)D], indexes=[102], mutator=org.pitest.mutationtest.engine.gregor.mutators.MathMutator] detected = SURVIVED
-stderr  : 12:11:56 AM PIT >> FINE : processed mutation in 68 ms.
-stderr  : 12:11:56 AM PIT >> FINE : Running mutation MutationDetails [id=MutationIdentifier [location=Location [clazz=mn.edu.must.sqat.ScholarshipCalculator, method=scholarship, methodDesc=(DIZ)I], indexes=[34], mutator=org.pitest.mutationtest.engine.gregor.mutators.ConditionalsBoundaryMutator], filename=ScholarshipCalculator.java, block=[7], lineNumber=52, description=changed conditional boundary, testsInOrder=[mn.edu.must.sqat.ScholarshipCalculatorTest.[engine:junit-jupiter]/[class:mn.edu.must.sqat.ScholarshipCalculatorTest]/[method:scholarship_isAlwaysValidPercent()]]]
-12:11:56 AM PIT >> FINE : MutationIdentifier [location=Location [clazz=mn.edu.must.sqat.ScholarshipCalculator, method=gpa, methodDesc=([D)D], indexes=[102], mutator=org.pitest.mutationtest.engine.gregor.mutators.MathMutator] SURVIVED
-stderr  : 12:11:56 AM PIT >> FINE : mutating method scholarship
-stderr  : 12:11:56 AM PIT >> FINE : 1 relevant test for scholarship
-stderr  : 12:11:56 AM PIT >> FINE : replaced class with mutant in 40 ms
-stderr  : 12:11:56 AM PIT >> FINE : Running 1 units
-stderr  : 12:11:56 AM PIT >> FINE : Mutation MutationIdentifier [location=Location [clazz=mn.edu.must.sqat.ScholarshipCalculator, method=scholarship, methodDesc=(DIZ)I], indexes=[34], mutator=org.pitest.mutationtest.engine.gregor.mutators.ConditionalsBoundaryMutator] detected = SURVIVED
-stderr  : 12:11:56 AM PIT >> FINE : processed mutation in 59 ms.
-stderr  : 12:11:56 AM PIT >> FINE : Running mutation MutationDetails [id=MutationIdentifier [location=Location [clazz=mn.edu.must.sqat.ScholarshipCalculator, method=letterGrade, methodDesc=(D)Ljava/lang/String;], indexes=[35], mutator=org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_ORDER_ELSE], filename=ScholarshipCalculator.java, block=[6], lineNumber=24, description=removed conditional - replaced comparison check with false, testsInOrder=[mn.edu.must.sqat.ScholarshipCalculatorTest.[engine:junit-jupiter]/[class:mn.edu.must.sqat.ScholarshipCalculatorTest]/[method:gpa_isAlwaysInRange()], mn.edu.must.sqat.ScholarshipCalculatorTest.[engine:junit-jupiter]/[class:mn.edu.must.sqat.ScholarshipCalculatorTest]/[method:letterGrade_returnsSomethingForAllRanges()]]]
-12:11:56 AM PIT >> FINE : MutationIdentifier [location=Location [clazz=mn.edu.must.sqat.ScholarshipCalculator, method=scholarship, methodDesc=(DIZ)I], indexes=[34], mutator=org.pitest.mutationtest.engine.gregor.mutators.ConditionalsBoundaryMutator] SURVIVED
-stderr  : 12:11:56 AM PIT >> FINE : mutating method letterGrade
-stderr  : 12:11:56 AM PIT >> FINE : 2 relevant test for letterGrade
-stderr  : 12:11:56 AM PIT >> FINE : replaced class with mutant in 52 ms
-stderr  : 12:11:56 AM PIT >> FINE : Running 1 units
-stderr  : 12:11:56 AM PIT >> FINE : Mutation MutationIdentifier [location=Location [clazz=mn.edu.must.sqat.ScholarshipCalculator, method=letterGrade, methodDesc=(D)Ljava/lang/String;], indexes=[35], mutator=org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_ORDER_ELSE] detected = SURVIVED
-stderr  : 12:11:56 AM PIT >> FINE : processed mutation in 90 ms.
-stderr  : 12:11:56 AM PIT >> FINE : Running mutation MutationDetails [id=MutationIdentifier [location=Location [clazz=mn.edu.must.sqat.ScholarshipCalculator, method=letterGrade, methodDesc=(D)Ljava/lang/String;], indexes=[6], mutator=org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_ORDER_ELSE], filename=ScholarshipCalculator.java, block=[0], lineNumber=20, description=removed conditional - replaced comparison check with false, testsInOrder=[mn.edu.must.sqat.ScholarshipCalculatorTest.[engine:junit-jupiter]/[class:mn.edu.must.sqat.ScholarshipCalculatorTest]/[method:gpa_isAlwaysInRange()], mn.edu.must.sqat.ScholarshipCalculatorTest.[engine:junit-jupiter]/[class:mn.edu.must.sqat.ScholarshipCalculatorTest]/[method:letterGrade_returnsSomethingForAllRanges()], mn.edu.must.sqat.ScholarshipCalculatorTest.[engine:junit-jupiter]/[class:mn.edu.must.sqat.ScholarshipCalculatorTest]/[method:letterGrade_invalidInputs_throw()]]]
-12:11:56 AM PIT >> FINE : MutationIdentifier [location=Location [clazz=mn.edu.must.sqat.ScholarshipCalculator, method=letterGrade, methodDesc=(D)Ljava/lang/String;], indexes=[35], mutator=org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_ORDER_ELSE] SURVIVED
-stderr  : 12:11:56 AM PIT >> FINE : mutating method letterGrade
-stderr  : 12:11:56 AM PIT >> FINE : 3 relevant test for letterGrade
-stderr  : 12:11:56 AM PIT >> FINE : replaced class with mutant in 60 ms
-stderr  : 12:11:56 AM PIT >> FINE : Running 1 units
-stderr  : 12:11:56 AM PIT >> FINE : Mutation MutationIdentifier [location=Location [clazz=mn.edu.must.sqat.ScholarshipCalculator, method=letterGrade, methodDesc=(D)Ljava/lang/String;], indexes=[6], mutator=org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_ORDER_ELSE] detected = KILLED by [mn.edu.must.sqat.ScholarshipCalculatorTest.[engine:junit-jupiter]/[class:mn.edu.must.sqat.ScholarshipCalculatorTest]/[method:gpa_isAlwaysInRange()]]
-stderr  : 12:11:56 AM PIT >> FINE : processed mutation in 95 ms.12:11:56 AM PIT >> FINE : MutationIdentifier [location=Location [clazz=mn.edu.must.sqat.ScholarshipCalculator, method=letterGrade, methodDesc=(D)Ljava/lang/String;], indexes=[6], mutator=org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_ORDER_ELSE] KILLED by [mn.edu.must.sqat.ScholarshipCalculatorTest.[engine:junit-jupiter]/[class:mn.edu.must.sqat.ScholarshipCalculatorTest]/[method:gpa_isAlwaysInRange()]]
-
-stderr  : 12:11:56 AM PIT >> FINE : Running mutation MutationDetails [id=MutationIdentifier [location=Location [clazz=mn.edu.must.sqat.ScholarshipCalculator, method=scholarship, methodDesc=(DIZ)I], indexes=[39], mutator=org.pitest.mutationtest.engine.gregor.mutators.returns.PrimitiveReturnsMutator], filename=ScholarshipCalculator.java, block=[9], lineNumber=52, description=replaced int return with 0 for mn/edu/must/sqat/ScholarshipCalculator::scholarship, testsInOrder=[mn.edu.must.sqat.ScholarshipCalculatorTest.[engine:junit-jupiter]/[class:mn.edu.must.sqat.ScholarshipCalculatorTest]/[method:scholarship_isAlwaysValidPercent()]]]
-stderr  : 12:11:56 AM PIT >> FINE : mutating method scholarship
-stderr  : 12:11:56 AM PIT >> FINE : 1 relevant test for scholarship
-stderr  : 12:11:57 AM PIT >> FINE : replaced class with mutant in 36 ms
-stderr  : 12:11:57 AM PIT >> FINE : Running 1 units
-12:11:57 AM PIT >> FINE : MutationIdentifier [location=Location [clazz=mn.edu.must.sqat.ScholarshipCalculator, method=scholarship, methodDesc=(DIZ)I], indexes=[39], mutator=org.pitest.mutationtest.engine.gregor.mutators.returns.PrimitiveReturnsMutator] SURVIVED
-stderr  : 12:11:57 AM PIT >> FINE : Mutation MutationIdentifier [location=Location [clazz=mn.edu.must.sqat.ScholarshipCalculator, method=scholarship, methodDesc=(DIZ)I], indexes=[39], mutator=org.pitest.mutationtest.engine.gregor.mutators.returns.PrimitiveReturnsMutator] detected = SURVIVED
-stderr  : 12:11:57 AM PIT >> FINE : processed mutation in 53 ms.
-stderr  : 12:11:57 AM PIT >> FINE : Running mutation MutationDetails [id=MutationIdentifier [location=Location [clazz=mn.edu.must.sqat.ScholarshipCalculator, method=gpa, methodDesc=([D)D], indexes=[134], mutator=org.pitest.mutationtest.engine.gregor.mutators.returns.PrimitiveReturnsMutator], filename=ScholarshipCalculator.java, block=[27], lineNumber=44, description=replaced double return with 0.0d for mn/edu/must/sqat/ScholarshipCalculator::gpa, testsInOrder=[mn.edu.must.sqat.ScholarshipCalculatorTest.[engine:junit-jupiter]/[class:mn.edu.must.sqat.ScholarshipCalculatorTest]/[method:gpa_isAlwaysInRange()]]]
-stderr  : 12:11:57 AM PIT >> FINE : mutating method gpa
-stderr  : 12:11:57 AM PIT >> FINE : 1 relevant test for gpa
-stderr  : 12:11:57 AM PIT >> FINE : replaced class with mutant in 36 ms
-stderr  : 12:11:57 AM PIT >> FINE : Running 1 units
-stderr  : 12:11:57 AM PIT >> FINE : Mutation MutationIdentifier [location=Location [clazz=mn.edu.must.sqat.ScholarshipCalculator, method=gpa, methodDesc=([D)D], indexes=[134], mutator=org.pitest.mutationtest.engine.gregor.mutators.returns.PrimitiveReturnsMutator] detected = SURVIVED
-stderr  : 12:11:57 AM PIT >> FINE : processed mutation in 51 ms.
-12:11:57 AM PIT >> FINE : MutationIdentifier [location=Location [clazz=mn.edu.must.sqat.ScholarshipCalculator, method=gpa, methodDesc=([D)D], indexes=[134], mutator=org.pitest.mutationtest.engine.gregor.mutators.returns.PrimitiveReturnsMutator] SURVIVED
-stderr  : 12:11:57 AM PIT >> FINE : Running mutation MutationDetails [id=MutationIdentifier [location=Location [clazz=mn.edu.must.sqat.ScholarshipCalculator, method=scholarship, methodDesc=(DIZ)I], indexes=[10], mutator=org.pitest.mutationtest.engine.gregor.mutators.ConditionalsBoundaryMutator], filename=ScholarshipCalculator.java, block=[1], lineNumber=48, description=changed conditional boundary, testsInOrder=[mn.edu.must.sqat.ScholarshipCalculatorTest.[engine:junit-jupiter]/[class:mn.edu.must.sqat.ScholarshipCalculatorTest]/[method:scholarship_isAlwaysValidPercent()], mn.edu.must.sqat.ScholarshipCalculatorTest.[engine:junit-jupiter]/[class:mn.edu.must.sqat.ScholarshipCalculatorTest]/[method:scholarship_invalidInputs_throw()]]]
-stderr  : 12:11:57 AM PIT >> FINE : mutating method scholarship
-stderr  : 12:11:57 AM PIT >> FINE : 2 relevant test for scholarship
-stderr  : 12:11:57 AM PIT >> FINE : replaced class with mutant in 40 ms
-stderr  : 12:11:57 AM PIT >> FINE : Running 1 units
-stderr  : 12:11:57 AM PIT >> FINE : Mutation MutationIdentifier [location=Location [clazz=mn.edu.must.sqat.ScholarshipCalculator, method=scholarship, methodDesc=(DIZ)I], indexes=[10], mutator=org.pitest.mutationtest.engine.gregor.mutators.ConditionalsBoundaryMutator] detected = KILLED by [mn.edu.must.sqat.ScholarshipCalculatorTest.[engine:junit-jupiter]/[class:mn.edu.must.sqat.ScholarshipCalculatorTest]/[method:scholarship_isAlwaysValidPercent()]]
-stderr  : 12:11:57 AM PIT >> FINE : processed mutation in 58 ms.
-12:11:57 AM PIT >> FINE : MutationIdentifier [location=Location [clazz=mn.edu.must.sqat.ScholarshipCalculator, method=scholarship, methodDesc=(DIZ)I], indexes=[10], mutator=org.pitest.mutationtest.engine.gregor.mutators.ConditionalsBoundaryMutator] KILLED by [mn.edu.must.sqat.ScholarshipCalculatorTest.[engine:junit-jupiter]/[class:mn.edu.must.sqat.ScholarshipCalculatorTest]/[method:scholarship_isAlwaysValidPercent()]]
-stderr  : 12:11:57 AM PIT >> FINE : Running mutation MutationDetails [id=MutationIdentifier [location=Location [clazz=mn.edu.must.sqat.ScholarshipCalculator, method=letterGrade, methodDesc=(D)Ljava/lang/String;], indexes=[26], mutator=org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_ORDER_ELSE], filename=ScholarshipCalculator.java, block=[4], lineNumber=23, description=removed conditional - replaced comparison check with false, testsInOrder=[mn.edu.must.sqat.ScholarshipCalculatorTest.[engine:junit-jupiter]/[class:mn.edu.must.sqat.ScholarshipCalculatorTest]/[method:gpa_isAlwaysInRange()], mn.edu.must.sqat.ScholarshipCalculatorTest.[engine:junit-jupiter]/[class:mn.edu.must.sqat.ScholarshipCalculatorTest]/[method:letterGrade_returnsSomethingForAllRanges()]]]
-stderr  : 12:11:57 AM PIT >> FINE : mutating method letterGrade
-stderr  : 12:11:57 AM PIT >> FINE : 2 relevant test for letterGrade
-stderr  : 12:11:57 AM PIT >> FINE : replaced class with mutant in 45 ms
-stderr  : 12:11:57 AM PIT >> FINE : Running 1 units
-stderr  : 12:11:57 AM PIT >> FINE : Mutation MutationIdentifier [location=Location [clazz=mn.edu.must.sqat.ScholarshipCalculator, method=letterGrade, methodDesc=(D)Ljava/lang/String;], indexes=[26], mutator=org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_ORDER_ELSE] detected = SURVIVED
-stderr  : 12:11:57 AM PIT >> FINE : processed mutation in 71 ms.
-stderr  : 12:11:57 AM PIT >> FINE : Running mutation MutationDetails [id=MutationIdentifier [location=Location [clazz=mn.edu.must.sqat.ScholarshipCalculator, method=letterGrade, methodDesc=(D)Ljava/lang/String;], indexes=[44], mutator=org.pitest.mutationtest.engine.gregor.mutators.ConditionalsBoundaryMutator], filename=ScholarshipCalculator.java, block=[8], lineNumber=25, description=changed conditional boundary, testsInOrder=[mn.edu.must.sqat.ScholarshipCalculatorTest.[engine:junit-jupiter]/[class:mn.edu.must.sqat.ScholarshipCalculatorTest]/[method:gpa_isAlwaysInRange()], mn.edu.must.sqat.ScholarshipCalculatorTest.[engine:junit-jupiter]/[class:mn.edu.must.sqat.ScholarshipCalculatorTest]/[method:letterGrade_returnsSomethingForAllRanges()]]]
-12:11:57 AM PIT >> FINE : MutationIdentifier [location=Location [clazz=mn.edu.must.sqat.ScholarshipCalculator, method=letterGrade, methodDesc=(D)Ljava/lang/String;], indexes=[26], mutator=org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_ORDER_ELSE] SURVIVED
-stderr  : 12:11:57 AM PIT >> FINE : mutating method letterGrade
-stderr  : 12:11:57 AM PIT >> FINE : 2 relevant test for letterGrade
-stderr  : 12:11:57 AM PIT >> FINE : replaced class with mutant in 38 ms
-stderr  : 12:11:57 AM PIT >> FINE : Running 1 units
-stderr  : 12:11:57 AM PIT >> FINE : Mutation MutationIdentifier [location=Location [clazz=mn.edu.must.sqat.ScholarshipCalculator, method=letterGrade, methodDesc=(D)Ljava/lang/String;], indexes=[44], mutator=org.pitest.mutationtest.engine.gregor.mutators.ConditionalsBoundaryMutator] detected = SURVIVED
-stderr  : 12:11:57 AM PIT >> FINE : processed mutation in 66 ms.
-stderr  : 12:11:57 AM PIT >> FINE : Running mutation MutationDetails [id=MutationIdentifier [location=Location [clazz=mn.edu.must.sqat.ScholarshipCalculator, method=letterGrade, methodDesc=(D)Ljava/lang/String;], indexes=[46], mutator=org.pitest.mutationtest.engine.gregor.mutators.returns.EmptyObjectReturnValsMutator], filename=ScholarshipCalculator.java, block=[9], lineNumber=25, description=replaced return value with "" for mn/edu/must/sqat/ScholarshipCalculator::letterGrade, testsInOrder=[mn.edu.must.sqat.ScholarshipCalculatorTest.[engine:junit-jupiter]/[class:mn.edu.must.sqat.ScholarshipCalculatorTest]/[method:gpa_isAlwaysInRange()], mn.edu.must.sqat.ScholarshipCalculatorTest.[engine:junit-jupiter]/[class:mn.edu.must.sqat.ScholarshipCalculatorTest]/[method:letterGrade_returnsSomethingForAllRanges()]]]
-12:11:57 AM PIT >> FINE : MutationIdentifier [location=Location [clazz=mn.edu.must.sqat.ScholarshipCalculator, method=letterGrade, methodDesc=(D)Ljava/lang/String;], indexes=[44], mutator=org.pitest.mutationtest.engine.gregor.mutators.ConditionalsBoundaryMutator] SURVIVED
-stderr  : 12:11:57 AM PIT >> FINE : mutating method letterGrade
-stderr  : 12:11:57 AM PIT >> FINE : 2 relevant test for letterGrade
-stderr  : 12:11:57 AM PIT >> FINE : replaced class with mutant in 38 ms
-stderr  : 12:11:57 AM PIT >> FINE : Running 1 units
-stderr  : 12:11:57 AM PIT >> FINE : Mutation MutationIdentifier [location=Location [clazz=mn.edu.must.sqat.ScholarshipCalculator, method=letterGrade, methodDesc=(D)Ljava/lang/String;], indexes=[46], mutator=org.pitest.mutationtest.engine.gregor.mutators.returns.EmptyObjectReturnValsMutator] detected = SURVIVED
-stderr  : 12:11:57 AM PIT >> FINE : processed mutation in 64 ms.
-stderr  : 12:11:57 AM PIT >> FINE : Running mutation MutationDetails [id=MutationIdentifier [location=Location [clazz=mn.edu.must.sqat.ScholarshipCalculator, method=scholarship, methodDesc=(DIZ)I], indexes=[12], mutator=org.pitest.mutationtest.engine.gregor.mutators.ConditionalsBoundaryMutator], filename=ScholarshipCalculator.java, block=[2], lineNumber=48, description=changed conditional boundary, testsInOrder=[mn.edu.must.sqat.ScholarshipCalculatorTest.[engine:junit-jupiter]/[class:mn.edu.must.sqat.ScholarshipCalculatorTest]/[method:scholarship_isAlwaysValidPercent()], mn.edu.must.sqat.ScholarshipCalculatorTest.[engine:junit-jupiter]/[class:mn.edu.must.sqat.ScholarshipCalculatorTest]/[method:scholarship_invalidInputs_throw()]]]
-12:11:57 AM PIT >> FINE : MutationIdentifier [location=Location [clazz=mn.edu.must.sqat.ScholarshipCalculator, method=letterGrade, methodDesc=(D)Ljava/lang/String;], indexes=[46], mutator=org.pitest.mutationtest.engine.gregor.mutators.returns.EmptyObjectReturnValsMutator] SURVIVED
-stderr  : 12:11:57 AM PIT >> FINE : mutating method scholarship
-stderr  : 12:11:57 AM PIT >> FINE : 2 relevant test for scholarship
-stderr  : 12:11:57 AM PIT >> FINE : replaced class with mutant in 35 ms
-stderr  : 12:11:57 AM PIT >> FINE : Running 1 units
-12:11:57 AM PIT >> FINE : MutationIdentifier [location=Location [clazz=mn.edu.must.sqat.ScholarshipCalculator, method=scholarship, methodDesc=(DIZ)I], indexes=[12], mutator=org.pitest.mutationtest.engine.gregor.mutators.ConditionalsBoundaryMutator] SURVIVED
-stderr  : 12:11:57 AM PIT >> FINE : Mutation MutationIdentifier [location=Location [clazz=mn.edu.must.sqat.ScholarshipCalculator, method=scholarship, methodDesc=(DIZ)I], indexes=[12], mutator=org.pitest.mutationtest.engine.gregor.mutators.ConditionalsBoundaryMutator] detected = SURVIVED
-stderr  : 12:11:57 AM PIT >> FINE : processed mutation in 61 ms.
-stderr  : 12:11:57 AM PIT >> FINE : Running mutation MutationDetails [id=MutationIdentifier [location=Location [clazz=mn.edu.must.sqat.ScholarshipCalculator, method=scholarship, methodDesc=(DIZ)I], indexes=[49], mutator=org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_ORDER_ELSE], filename=ScholarshipCalculator.java, block=[11], lineNumber=53, description=removed conditional - replaced comparison check with false, testsInOrder=[mn.edu.must.sqat.ScholarshipCalculatorTest.[engine:junit-jupiter]/[class:mn.edu.must.sqat.ScholarshipCalculatorTest]/[method:scholarship_isAlwaysValidPercent()]]]
-stderr  : 12:11:57 AM PIT >> FINE : mutating method scholarship
-stderr  : 12:11:57 AM PIT >> FINE : 1 relevant test for scholarship
-stderr  : 12:11:57 AM PIT >> FINE : replaced class with mutant in 39 ms
-stderr  : 12:11:57 AM PIT >> FINE : Running 1 units
-stderr  : 12:11:57 AM PIT >> FINE : Mutation MutationIdentifier [location=Location [clazz=mn.edu.must.sqat.ScholarshipCalculator, method=scholarship, methodDesc=(DIZ)I], indexes=[49], mutator=org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_ORDER_ELSE] detected = SURVIVED
-stderr  : 12:11:57 AM PIT >> FINE : processed mutation in 56 ms.
-12:11:57 AM PIT >> FINE : MutationIdentifier [location=Location [clazz=mn.edu.must.sqat.ScholarshipCalculator, method=scholarship, methodDesc=(DIZ)I], indexes=[49], mutator=org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_ORDER_ELSE] SURVIVED
-stderr  : 12:11:57 AM PIT >> FINE : Running mutation MutationDetails [id=MutationIdentifier [location=Location [clazz=mn.edu.must.sqat.ScholarshipCalculator, method=scholarship, methodDesc=(DIZ)I], indexes=[49], mutator=org.pitest.mutationtest.engine.gregor.mutators.ConditionalsBoundaryMutator], filename=ScholarshipCalculator.java, block=[11], lineNumber=53, description=changed conditional boundary, testsInOrder=[mn.edu.must.sqat.ScholarshipCalculatorTest.[engine:junit-jupiter]/[class:mn.edu.must.sqat.ScholarshipCalculatorTest]/[method:scholarship_isAlwaysValidPercent()]]]
-stderr  : 12:11:57 AM PIT >> FINE : mutating method scholarship
-stderr  : 12:11:57 AM PIT >> FINE : 1 relevant test for scholarship
-stderr  : 12:11:57 AM PIT >> FINE : replaced class with mutant in 37 ms
-stderr  : 12:11:57 AM PIT >> FINE : Running 1 units
-stderr  : 12:11:57 AM PIT >> FINE : Mutation MutationIdentifier [location=Location [clazz=mn.edu.must.sqat.ScholarshipCalculator, method=scholarship, methodDesc=(DIZ)I], indexes=[49], mutator=org.pitest.mutationtest.engine.gregor.mutators.ConditionalsBoundaryMutator] detected = SURVIVED
-stderr  : 12:11:57 AM PIT >> FINE : processed mutation in 54 ms.
-stderr  : 12:11:57 AM PIT >> FINE : Running mutation MutationDetails [id=MutationIdentifier [location=Location [clazz=mn.edu.must.sqat.ScholarshipCalculator, method=gpa, methodDesc=([D)D], indexes=[118], mutator=org.pitest.mutationtest.engine.gregor.mutators.MathMutator], filename=ScholarshipCalculator.java, block=[25], lineNumber=40, description=Replaced double addition with subtraction, testsInOrder=[mn.edu.must.sqat.ScholarshipCalculatorTest.[engine:junit-jupiter]/[class:mn.edu.must.sqat.ScholarshipCalculatorTest]/[method:gpa_isAlwaysInRange()]]]
-12:11:57 AM PIT >> FINE : MutationIdentifier [location=Location [clazz=mn.edu.must.sqat.ScholarshipCalculator, method=scholarship, methodDesc=(DIZ)I], indexes=[49], mutator=org.pitest.mutationtest.engine.gregor.mutators.ConditionalsBoundaryMutator] SURVIVED
-stderr  : 12:11:57 AM PIT >> FINE : mutating method gpa
-stderr  : 12:11:57 AM PIT >> FINE : 1 relevant test for gpa
-stderr  : 12:11:57 AM PIT >> FINE : replaced class with mutant in 45 ms
-stderr  : 12:11:57 AM PIT >> FINE : Running 1 units
-stderr  : 12:11:57 AM PIT >> FINE : Mutation MutationIdentifier [location=Location [clazz=mn.edu.must.sqat.ScholarshipCalculator, method=gpa, methodDesc=([D)D], indexes=[118], mutator=org.pitest.mutationtest.engine.gregor.mutators.MathMutator] detected = SURVIVED
-stderr  : 12:11:57 AM PIT >> FINE : processed mutation in 59 ms.
-stderr  : 12:11:57 AM PIT >> FINE : Running mutation MutationDetails [id=MutationIdentifier [location=Location [clazz=mn.edu.must.sqat.ScholarshipCalculator, method=letterGrade, methodDesc=(D)Ljava/lang/String;], indexes=[53], mutator=org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_ORDER_ELSE], filename=ScholarshipCalculator.java, block=[10], lineNumber=26, description=removed conditional - replaced comparison check with false, testsInOrder=[mn.edu.must.sqat.ScholarshipCalculatorTest.[engine:junit-jupiter]/[class:mn.edu.must.sqat.ScholarshipCalculatorTest]/[method:gpa_isAlwaysInRange()], mn.edu.must.sqat.ScholarshipCalculatorTest.[engine:junit-jupiter]/[class:mn.edu.must.sqat.ScholarshipCalculatorTest]/[method:letterGrade_returnsSomethingForAllRanges()]]]
-12:11:57 AM PIT >> FINE : MutationIdentifier [location=Location [clazz=mn.edu.must.sqat.ScholarshipCalculator, method=gpa, methodDesc=([D)D], indexes=[118], mutator=org.pitest.mutationtest.engine.gregor.mutators.MathMutator] SURVIVED
-stderr  : 12:11:57 AM PIT >> FINE : mutating method letterGrade
-stderr  : 12:11:57 AM PIT >> FINE : 2 relevant test for letterGrade
-stderr  : 12:11:57 AM PIT >> FINE : replaced class with mutant in 37 ms
-stderr  : 12:11:57 AM PIT >> FINE : Running 1 units
-stderr  : 12:11:57 AM PIT >> FINE : Mutation MutationIdentifier [location=Location [clazz=mn.edu.must.sqat.ScholarshipCalculator, method=letterGrade, methodDesc=(D)Ljava/lang/String;], indexes=[53], mutator=org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_ORDER_ELSE] detected = SURVIVED
-stderr  : 12:11:57 AM PIT >> FINE : processed mutation in 59 ms.
-12:11:57 AM PIT >> FINE : MutationIdentifier [location=Location [clazz=mn.edu.must.sqat.ScholarshipCalculator, method=letterGrade, methodDesc=(D)Ljava/lang/String;], indexes=[53], mutator=org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_ORDER_ELSE] SURVIVED
-stderr  : 12:11:57 AM PIT >> FINE : Running mutation MutationDetails [id=MutationIdentifier [location=Location [clazz=mn.edu.must.sqat.ScholarshipCalculator, method=scholarship, methodDesc=(DIZ)I], indexes=[12], mutator=org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_ORDER_ELSE], filename=ScholarshipCalculator.java, block=[2], lineNumber=48, description=removed conditional - replaced comparison check with false, testsInOrder=[mn.edu.must.sqat.ScholarshipCalculatorTest.[engine:junit-jupiter]/[class:mn.edu.must.sqat.ScholarshipCalculatorTest]/[method:scholarship_isAlwaysValidPercent()], mn.edu.must.sqat.ScholarshipCalculatorTest.[engine:junit-jupiter]/[class:mn.edu.must.sqat.ScholarshipCalculatorTest]/[method:scholarship_invalidInputs_throw()]]]
-stderr  : 12:11:57 AM PIT >> FINE : mutating method scholarship
-stderr  : 12:11:57 AM PIT >> FINE : 2 relevant test for scholarship
-stderr  : 12:11:57 AM PIT >> FINE : replaced class with mutant in 37 ms
-stderr  : 12:11:57 AM PIT >> FINE : Running 1 units
-stderr  : 12:11:57 AM PIT >> FINE : Mutation MutationIdentifier [location=Location [clazz=mn.edu.must.sqat.ScholarshipCalculator, method=scholarship, methodDesc=(DIZ)I], indexes=[12], mutator=org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_ORDER_ELSE] detected = KILLED by [mn.edu.must.sqat.ScholarshipCalculatorTest.[engine:junit-jupiter]/[class:mn.edu.must.sqat.ScholarshipCalculatorTest]/[method:scholarship_invalidInputs_throw()]]
-stderr  : 12:11:57 AM PIT >> FINE : processed mutation in 61 ms.
-stderr  : 12:11:57 AM PIT >> FINE : Running mutation MutationDetails [id=MutationIdentifier [location=Location [clazz=mn.edu.must.sqat.ScholarshipCalculator, method=scholarship, methodDesc=(DIZ)I], indexes=[51], mutator=org.pitest.mutationtest.engine.gregor.mutators.returns.PrimitiveReturnsMutator], filename=ScholarshipCalculator.java, block=[12], lineNumber=53, description=replaced int return with 0 for mn/edu/must/sqat/ScholarshipCalculator::scholarship, testsInOrder=[mn.edu.must.sqat.ScholarshipCalculatorTest.[engine:junit-jupiter]/[class:mn.edu.must.sqat.ScholarshipCalculatorTest]/[method:scholarship_isAlwaysValidPercent()]]]
-12:11:57 AM PIT >> FINE : MutationIdentifier [location=Location [clazz=mn.edu.must.sqat.ScholarshipCalculator, method=scholarship, methodDesc=(DIZ)I], indexes=[12], mutator=org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_ORDER_ELSE] KILLED by [mn.edu.must.sqat.ScholarshipCalculatorTest.[engine:junit-jupiter]/[class:mn.edu.must.sqat.ScholarshipCalculatorTest]/[method:scholarship_invalidInputs_throw()]]
-stderr  : 12:11:57 AM PIT >> FINE : mutating method scholarship
-stderr  : 12:11:57 AM PIT >> FINE : 1 relevant test for scholarship
-stderr  : 12:11:57 AM PIT >> FINE : replaced class with mutant in 36 ms
-stderr  : 12:11:57 AM PIT >> FINE : Running 1 units
-stderr  : 12:11:57 AM PIT >> FINE : Mutation MutationIdentifier [location=Location [clazz=mn.edu.must.sqat.ScholarshipCalculator, method=scholarship, methodDesc=(DIZ)I], indexes=[51], mutator=org.pitest.mutationtest.engine.gregor.mutators.returns.PrimitiveReturnsMutator] detected = SURVIVED
-stderr  : 12:11:57 AM PIT >> FINE : processed mutation in 49 ms.12:11:57 AM PIT >> FINE : MutationIdentifier [location=Location [clazz=mn.edu.must.sqat.ScholarshipCalculator, method=scholarship, methodDesc=(DIZ)I], indexes=[51], mutator=org.pitest.mutationtest.engine.gregor.mutators.returns.PrimitiveReturnsMutator] SURVIVED
-
-stderr  : 12:11:57 AM PIT >> FINE : Running mutation MutationDetails [id=MutationIdentifier [location=Location [clazz=mn.edu.must.sqat.ScholarshipCalculator, method=scholarship, methodDesc=(DIZ)I], indexes=[10], mutator=org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_ORDER_ELSE], filename=ScholarshipCalculator.java, block=[1], lineNumber=48, description=removed conditional - replaced comparison check with false, testsInOrder=[mn.edu.must.sqat.ScholarshipCalculatorTest.[engine:junit-jupiter]/[class:mn.edu.must.sqat.ScholarshipCalculatorTest]/[method:scholarship_isAlwaysValidPercent()], mn.edu.must.sqat.ScholarshipCalculatorTest.[engine:junit-jupiter]/[class:mn.edu.must.sqat.ScholarshipCalculatorTest]/[method:scholarship_invalidInputs_throw()]]]
-stderr  : 12:11:57 AM PIT >> FINE : mutating method scholarship
-stderr  : 12:11:57 AM PIT >> FINE : 2 relevant test for scholarship
-stderr  : 12:11:57 AM PIT >> FINE : replaced class with mutant in 58 ms
-stderr  : 12:11:57 AM PIT >> FINE : Running 1 units
-12:11:57 AM PIT >> FINE : MutationIdentifier [location=Location [clazz=mn.edu.must.sqat.ScholarshipCalculator, method=scholarship, methodDesc=(DIZ)I], indexes=[10], mutator=org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_ORDER_ELSE] KILLED by [mn.edu.must.sqat.ScholarshipCalculatorTest.[engine:junit-jupiter]/[class:mn.edu.must.sqat.ScholarshipCalculatorTest]/[method:scholarship_isAlwaysValidPercent()]]
-stderr  : 12:11:57 AM PIT >> FINE : Mutation MutationIdentifier [location=Location [clazz=mn.edu.must.sqat.ScholarshipCalculator, method=scholarship, methodDesc=(DIZ)I], indexes=[10], mutator=org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_ORDER_ELSE] detected = KILLED by [mn.edu.must.sqat.ScholarshipCalculatorTest.[engine:junit-jupiter]/[class:mn.edu.must.sqat.ScholarshipCalculatorTest]/[method:scholarship_isAlwaysValidPercent()]]
-stderr  : 12:11:57 AM PIT >> FINE : processed mutation in 99 ms.
-12:11:57 AM PIT >> FINE : Exit code was - OK
-12:11:57 AM PIT >> FINE : Minion exited ok
-/12:11:58 AM PIT >> INFO : Completed in 6 seconds
+9:30:47 PM PIT >> INFO : Verbose logging is disabled. If you encounter a problem, please enable it before reporting an issue.
+9:30:47 PM PIT >> INFO : Created 1 mutation test units in pre scan
+9:30:48 PM PIT >> INFO : Sending 2 test classes to minion
+9:30:48 PM PIT >> INFO : Sent tests to minion
+/-\|/-9:30:49 PM PIT >> INFO : Calculated coverage in 1 seconds.
+9:30:49 PM PIT >> INFO : Created 1 mutation test units
+/9:30:54 PM PIT >> INFO : Completed in 6 seconds
 ================================================================================
 - Mutators
 ================================================================================
@@ -504,9 +80,21 @@ stderr  : 12:11:57 AM PIT >> FINE : processed mutation in 99 ms.
 > MEMORY_ERROR 0 NOT_STARTED 0 STARTED 0 RUN_ERROR 0 
 > NO_COVERAGE 0 
 --------------------------------------------------------------------------------
+> org.pitest.mutationtest.engine.gregor.mutators.experimental.SwitchMutator
+>> Generated 1 Killed 0 (0%)
+> KILLED 0 SURVIVED 1 TIMED_OUT 0 NON_VIABLE 0 
+> MEMORY_ERROR 0 NOT_STARTED 0 STARTED 0 RUN_ERROR 0 
+> NO_COVERAGE 0 
+--------------------------------------------------------------------------------
 > org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_ELSE
 >> Generated 3 Killed 2 (67%)
 > KILLED 2 SURVIVED 1 TIMED_OUT 0 NON_VIABLE 0 
+> MEMORY_ERROR 0 NOT_STARTED 0 STARTED 0 RUN_ERROR 0 
+> NO_COVERAGE 0 
+--------------------------------------------------------------------------------
+> org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_ORDER_IF
+>> Generated 14 Killed 4 (29%)
+> KILLED 4 SURVIVED 10 TIMED_OUT 0 NON_VIABLE 0 
 > MEMORY_ERROR 0 NOT_STARTED 0 STARTED 0 RUN_ERROR 0 
 > NO_COVERAGE 0 
 --------------------------------------------------------------------------------
@@ -519,6 +107,12 @@ stderr  : 12:11:57 AM PIT >> FINE : processed mutation in 99 ms.
 > org.pitest.mutationtest.engine.gregor.mutators.returns.EmptyObjectReturnValsMutator
 >> Generated 5 Killed 0 (0%)
 > KILLED 0 SURVIVED 5 TIMED_OUT 0 NON_VIABLE 0 
+> MEMORY_ERROR 0 NOT_STARTED 0 STARTED 0 RUN_ERROR 0 
+> NO_COVERAGE 0 
+--------------------------------------------------------------------------------
+> org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_IF
+>> Generated 3 Killed 2 (67%)
+> KILLED 2 SURVIVED 1 TIMED_OUT 0 NON_VIABLE 0 
 > MEMORY_ERROR 0 NOT_STARTED 0 STARTED 0 RUN_ERROR 0 
 > NO_COVERAGE 0 
 --------------------------------------------------------------------------------
@@ -537,14 +131,13 @@ stderr  : 12:11:57 AM PIT >> FINE : processed mutation in 99 ms.
 - Statistics
 ================================================================================
 >> Line Coverage (for mutated classes only): 25/25 (100%)
->> 2 tests examined
->> Generated 45 mutations Killed 11 (24%)
->> Mutations with no coverage 0. Test strength 24%
->> Ran 68 tests (1.51 tests per mutation)
+>> Generated 63 mutations Killed 17 (27%)
+>> Mutations with no coverage 0. Test strength 27%
+>> Ran 97 tests (1.54 tests per mutation)
 Enhanced functionality available at https://www.arcmutate.com/
 [[1;34mINFO[m] [1m------------------------------------------------------------------------[m
 [[1;34mINFO[m] [1;32mBUILD SUCCESS[m
 [[1;34mINFO[m] [1m------------------------------------------------------------------------[m
-[[1;34mINFO[m] Total time:  8.354 s
-[[1;34mINFO[m] Finished at: 2026-11-28T00:11:58+08:00
+[[1;34mINFO[m] Total time:  9.543 s
+[[1;34mINFO[m] Finished at: 2026-12-01T21:30:54+08:00
 [[1;34mINFO[m] [1m------------------------------------------------------------------------[m
